@@ -1,0 +1,5213 @@
+{
+  "site": {
+    "name": "白哥工具箱",
+    "slogan": "工具软件 · 创业项目",
+    "description": "白哥工具箱，工具软件与创业项目资源整理。",
+    "updatedAt": "2026-12-25 17:31",
+    "version": "2026.12.25.12"
+  },
+  "categories": [
+    {
+      "id": "tools",
+      "label": "工具软件",
+      "description": "按原期号收录的工具资源",
+      "emoji": "🎮",
+      "tone": "tools"
+    },
+    {
+      "id": "business",
+      "label": "创业项目",
+      "description": "敬请期待",
+      "emoji": "💸",
+      "tone": "business"
+    }
+  ],
+  "platforms": [
+    {
+      "id": "all",
+      "label": "全部设备"
+    }
+  ],
+  "banners": [],
+  "resources": [
+    {
+      "id": "feige-150期",
+      "order": 0,
+      "issue": "【150期】",
+      "title": "液态玻璃效果",
+      "summary": "液态玻璃效果点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "150期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.xunlei.com/s/VP8JVCb9r_Bit6Jq4_i0BzdEA1?pwd=m764#",
+      "code": "m764",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VP8JVCb9r_Bit6Jq4_i0BzdEA1?pwd=m764#",
+          "code": "m764"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-149期",
+      "order": 1,
+      "issue": "【149期】",
+      "title": "边解压边释放空间",
+      "summary": "边解压边释放空间点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "149期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/a081d3107172",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/a081d3107172",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-148期",
+      "order": 2,
+      "issue": "【148期】",
+      "title": "uu远程平替",
+      "summary": "uu远程平替点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "148期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/32e9094b13c7",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/32e9094b13c7",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-147期",
+      "order": 3,
+      "issue": "【147期】",
+      "title": "任何游戏与窗口实现多帧生成",
+      "summary": "任何游戏与窗口实现多帧生成点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "147期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/b32048952731",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/b32048952731",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-146期",
+      "order": 4,
+      "issue": "【146期】",
+      "title": "汽水音乐刷广告",
+      "summary": "汽水音乐刷广告点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "146期"
+      ],
+      "icon": "🎵",
+      "link": "https://pan.quark.cn/s/98a2de417510",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/98a2de417510",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-145期",
+      "order": 5,
+      "issue": "【145期】",
+      "title": "开源投屏工具",
+      "summary": "开源投屏工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "145期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.quark.cn/s/70ddc3a02332",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/70ddc3a02332",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-144期",
+      "order": 6,
+      "issue": "【144期】",
+      "title": "PS5游戏移植电脑",
+      "summary": "PS5游戏移植电脑点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "144期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/c6c057fcf4b1",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/c6c057fcf4b1",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-143期",
+      "order": 7,
+      "issue": "【143期】",
+      "title": "剪映平替",
+      "summary": "剪映平替点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "143期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.quark.cn/s/7c5cf1e077ee",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/7c5cf1e077ee",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-142期",
+      "order": 8,
+      "issue": "【142期】",
+      "title": "视频转公众号工具",
+      "summary": "视频转公众号工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "142期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.quark.cn/s/5131c50251d9",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/5131c50251d9",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-142期-2",
+      "order": 9,
+      "issue": "【142期】",
+      "title": "无需会员下载网盘软件",
+      "summary": "无需会员下载网盘软件备用下载  点我下载",
+      "category": "tools",
+      "type": "夸克网盘 / 迅雷网盘",
+      "tags": [
+        "夸克网盘",
+        "迅雷网盘",
+        "142期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/b3b757532f8e",
+      "code": "",
+      "links": [
+        {
+          "label": "备用下载",
+          "url": "https://pan.quark.cn/s/b3b757532f8e",
+          "code": ""
+        },
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VP4xVMyJm0hnqfcc98ITTrX9A1?pwd=d4eq#",
+          "code": "d4eq"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-141期",
+      "order": 10,
+      "issue": "【141期】",
+      "title": "安卓去广告",
+      "summary": "安卓去广告点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "141期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/71e316e31595",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/71e316e31595",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-140期",
+      "order": 11,
+      "issue": "【140期】",
+      "title": "演唱会模拟器",
+      "summary": "演唱会模拟器点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "140期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.quark.cn/s/a5be869cd22b",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/a5be869cd22b",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-139期",
+      "order": 12,
+      "issue": "【139期】",
+      "title": "手机变掌机",
+      "summary": "手机变掌机点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "139期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/1aaae32b72ba",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/1aaae32b72ba",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-138期",
+      "order": 13,
+      "issue": "【138期】",
+      "title": "家里老电视变Iphone TV",
+      "summary": "家里老电视变Iphone TV点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "138期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/700da649c08e",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/700da649c08e",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-137期",
+      "order": 14,
+      "issue": "【137期】",
+      "title": "轻小说阅读器",
+      "summary": "轻小说阅读器点我下载 备用下载",
+      "category": "tools",
+      "type": "夸克网盘 / 迅雷网盘",
+      "tags": [
+        "夸克网盘",
+        "迅雷网盘",
+        "137期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/1cd4f1713bf2",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/1cd4f1713bf2",
+          "code": ""
+        },
+        {
+          "label": "备用下载",
+          "url": "https://pan.xunlei.com/s/VP4IUrij6qlSaWoQlO-0TGumA1?pwd=2atz#",
+          "code": "2atz"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-136期",
+      "order": 15,
+      "issue": "【136期】",
+      "title": "Filee格式转换",
+      "summary": "Filee格式转换点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "136期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/baf59fc73a73",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/baf59fc73a73",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-135期",
+      "order": 16,
+      "issue": "【135期】",
+      "title": "酷狗音乐概念版",
+      "summary": "酷狗音乐概念版点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "135期"
+      ],
+      "icon": "🎵",
+      "link": "https://pan.quark.cn/s/e48591750da1",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/e48591750da1",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-134期",
+      "order": 17,
+      "issue": "【134期】",
+      "title": "音乐播放器",
+      "summary": "音乐播放器点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "134期"
+      ],
+      "icon": "🎵",
+      "link": "https://pan.quark.cn/s/a661be4d12a5",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/a661be4d12a5",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-133期",
+      "order": 18,
+      "issue": "【133期】",
+      "title": "红果电脑TV双版本",
+      "summary": "红果电脑TV双版本点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "133期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/5ba689e65dcc",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/5ba689e65dcc",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-132期",
+      "order": 19,
+      "issue": "【132期】",
+      "title": "ps平替",
+      "summary": "ps平替点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "132期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/de1fc879c977",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/de1fc879c977",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-131期",
+      "order": 20,
+      "issue": "【131期】",
+      "title": "z次方输入法",
+      "summary": "z次方输入法点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "131期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/f363405c8a35",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/f363405c8a35",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-130期",
+      "order": 21,
+      "issue": "【130期】",
+      "title": "湛蓝色房间，自律神器",
+      "summary": "湛蓝色房间，自律神器点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "130期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/efa615fafc87",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/efa615fafc87",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-129期",
+      "order": 22,
+      "issue": "【129期】",
+      "title": "Diplay-Carplay",
+      "summary": "Diplay-Carplay点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "129期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/5ceea2356428",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/5ceea2356428",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-128期",
+      "order": 23,
+      "issue": "【128期】",
+      "title": "追番神器",
+      "summary": "追番神器点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "128期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/fb39897698ef",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/fb39897698ef",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-127期",
+      "order": 24,
+      "issue": "【127期】",
+      "title": "学英语输入法",
+      "summary": "学英语输入法点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "127期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/21f1eb265d5c",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/21f1eb265d5c",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-126期",
+      "order": 25,
+      "issue": "【126期】",
+      "title": "游戏盒子",
+      "summary": "游戏盒子点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "126期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/efed20b1cdea",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/efed20b1cdea",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-125期",
+      "order": 26,
+      "issue": "【125期】",
+      "title": "六倍帧生成",
+      "summary": "六倍帧生成点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "125期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/23d3bfd61059",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/23d3bfd61059",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-124期",
+      "order": 27,
+      "issue": "【124期】",
+      "title": "DLSS5多帧生成解锁",
+      "summary": "DLSS5多帧生成解锁点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "124期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/3ef5551b3c86",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/3ef5551b3c86",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-123期",
+      "order": 28,
+      "issue": "【123期】",
+      "title": "灵动岛便携工具",
+      "summary": "灵动岛便携工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "123期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/75701185f99c",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/75701185f99c",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-122期",
+      "order": 29,
+      "issue": "【122期】",
+      "title": "桌面整理工具",
+      "summary": "桌面整理工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "122期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/49f978111015",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/49f978111015",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-121期",
+      "order": 30,
+      "issue": "【121期】",
+      "title": "Dlss 5画质增强助手",
+      "summary": "Dlss 5画质增强助手点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "121期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/cb547f61b214",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/cb547f61b214",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-120期",
+      "order": 31,
+      "issue": "【120期】",
+      "title": "桌面美化工具",
+      "summary": "桌面美化工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "120期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/c96adef51ad9",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/c96adef51ad9",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-119期",
+      "order": 32,
+      "issue": "【119期】",
+      "title": "图吧工具箱重构版",
+      "summary": "图吧工具箱重构版点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "119期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/0cf28952d7df",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/0cf28952d7df",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-118期",
+      "order": 33,
+      "issue": "【118期】",
+      "title": "k歌工具",
+      "summary": "k歌工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "118期"
+      ],
+      "icon": "🎵",
+      "link": "https://pan.quark.cn/s/92141658be44",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/92141658be44",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-117期",
+      "order": 34,
+      "issue": "【117期】",
+      "title": "三款下载工具",
+      "summary": "三款下载工具蘑菇下载  ode下载 基地下载",
+      "category": "tools",
+      "type": "夸克网盘 / 迅雷网盘",
+      "tags": [
+        "夸克网盘",
+        "迅雷网盘",
+        "117期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/97b00f3efe91",
+      "code": "",
+      "links": [
+        {
+          "label": "蘑菇下载",
+          "url": "https://pan.quark.cn/s/97b00f3efe91",
+          "code": ""
+        },
+        {
+          "label": "ode下载",
+          "url": "https://pan.xunlei.com/s/VOwk9jd-Y6fiuov72VlDts4cA1?pwd=s2w8#",
+          "code": "s2w8"
+        },
+        {
+          "label": "基地下载",
+          "url": "https://pan.quark.cn/s/d8ad8e6c9cbe",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-116期",
+      "order": 35,
+      "issue": "【116期】",
+      "title": "游戏辅助工具箱",
+      "summary": "游戏辅助工具箱点我下载   备用下载",
+      "category": "tools",
+      "type": "夸克网盘 / 迅雷网盘",
+      "tags": [
+        "夸克网盘",
+        "迅雷网盘",
+        "116期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/70b844f9b5d7",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/70b844f9b5d7",
+          "code": ""
+        },
+        {
+          "label": "备用下载",
+          "url": "https://pan.xunlei.com/s/VP0WEop_Hd-vrG-jiHA2gGvtA1?pwd=e6uu#",
+          "code": "e6uu"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-115期",
+      "order": 36,
+      "issue": "【115期】",
+      "title": "英语学习播放器",
+      "summary": "英语学习播放器点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "115期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/229004e7b48c",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/229004e7b48c",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-114期",
+      "order": 37,
+      "issue": "【114期】",
+      "title": "内容分发工具",
+      "summary": "内容分发工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "114期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/e683493290dc",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/e683493290dc",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-113期",
+      "order": 38,
+      "issue": "【113期】",
+      "title": "续火花工具",
+      "summary": "续火花工具点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "113期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.xunlei.com/s/VP0CBqKjrP0qM0OusKZmCdsUA1?pwd=j7xf#",
+      "code": "j7xf",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VP0CBqKjrP0qM0OusKZmCdsUA1?pwd=j7xf#",
+          "code": "j7xf"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-112期",
+      "order": 39,
+      "issue": "【112期】",
+      "title": "QQ空间恢复工具",
+      "summary": "QQ空间恢复工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "112期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/9507fb76552b",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/9507fb76552b",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-111期",
+      "order": 40,
+      "issue": "【111期】",
+      "title": "多线程下载工具",
+      "summary": "多线程下载工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "111期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/836b0cbef770",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/836b0cbef770",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-110期",
+      "order": 41,
+      "issue": "【110期】",
+      "title": "维修人员工具箱",
+      "summary": "维修人员工具箱点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "110期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/caa62c52bf6f",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/caa62c52bf6f",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-109期",
+      "order": 42,
+      "issue": "【109期】",
+      "title": "Word排版工具",
+      "summary": "Word排版工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "109期"
+      ],
+      "icon": "📄",
+      "link": "https://pan.quark.cn/s/2635f66b077e",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/2635f66b077e",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-108期",
+      "order": 43,
+      "issue": "【108期】",
+      "title": "开源版ZTools",
+      "summary": "开源版ZTools点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "108期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/6dea179b065f",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/6dea179b065f",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-107期",
+      "order": 44,
+      "issue": "【107期】",
+      "title": "Office安装部署",
+      "summary": "Office安装部署点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "107期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/c5485b7c5953",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/c5485b7c5953",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-106期",
+      "order": 45,
+      "issue": "【106期】",
+      "title": "无损音乐听歌下载",
+      "summary": "无损音乐听歌下载点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "106期"
+      ],
+      "icon": "🎵",
+      "link": "https://pan.quark.cn/s/9c7f7d5fed70",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/9c7f7d5fed70",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-105期",
+      "order": 46,
+      "issue": "【105期】",
+      "title": "OCR文字识别工具",
+      "summary": "OCR文字识别工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "105期"
+      ],
+      "icon": "📄",
+      "link": "https://pan.quark.cn/s/2aeb2d89f686",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/2aeb2d89f686",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-104期",
+      "order": 47,
+      "issue": "【104期】",
+      "title": "三角洲游戏优化",
+      "summary": "三角洲游戏优化点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "104期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/c8c35ccb3174",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/c8c35ccb3174",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-103期",
+      "order": 48,
+      "issue": "【103期】",
+      "title": "Win系统优化工具Win系统优化工具",
+      "summary": "Win系统优化工具Win系统优化工具",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "103期"
+      ],
+      "icon": "🛠️",
+      "link": "https://pan.quark.cn/s/f5f6d064287f",
+      "code": "",
+      "links": [
+        {
+          "label": "Win系统优化工具",
+          "url": "https://pan.quark.cn/s/f5f6d064287f",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-102期",
+      "order": 49,
+      "issue": "【102期】",
+      "title": "toolknit工具箱",
+      "summary": "toolknit工具箱点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "102期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/88f92c24d205",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/88f92c24d205",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-101期",
+      "order": 50,
+      "issue": "【101期】",
+      "title": "各盘符深度清理",
+      "summary": "各盘符深度清理点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "101期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/11bd280b50f4",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/11bd280b50f4",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-100期",
+      "order": 51,
+      "issue": "【100期】",
+      "title": "机器码修复工具",
+      "summary": "机器码修复工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "100期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/7640a8551900",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/7640a8551900",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-99期",
+      "order": 52,
+      "issue": "【99期】",
+      "title": "鼠鼠格式转换工具",
+      "summary": "鼠鼠格式转换工具点我下载    备用下载",
+      "category": "tools",
+      "type": "夸克网盘 / 迅雷网盘",
+      "tags": [
+        "夸克网盘",
+        "迅雷网盘",
+        "99期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/acaa12f2e0d4",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/acaa12f2e0d4",
+          "code": ""
+        },
+        {
+          "label": "备用下载",
+          "url": "https://pan.xunlei.com/s/VOzqO4E74iROuxyWWcv8BbY4A1?pwd=8azd#",
+          "code": "8azd"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-98期",
+      "order": 53,
+      "issue": "【98期】",
+      "title": "C盘智能可视化清理",
+      "summary": "C盘智能可视化清理点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "98期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/9b4d5548e243",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/9b4d5548e243",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-97期",
+      "order": 54,
+      "issue": "【97期】",
+      "title": "异地组网聊天传文件",
+      "summary": "异地组网聊天传文件点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "97期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/4d0009bd1a26",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/4d0009bd1a26",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-96期",
+      "order": 55,
+      "issue": "【96期】",
+      "title": "游戏性能提升",
+      "summary": "游戏性能提升点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "96期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/2d20a95a5f4c",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/2d20a95a5f4c",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-95期",
+      "order": 56,
+      "issue": "【95期】",
+      "title": "亲测推荐夯爆软件",
+      "summary": "亲测推荐夯爆软件大文件传输工具    游戏系统优化   geek卸载工具   全平台下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "95期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/55e8afcaea6d",
+      "code": "",
+      "links": [
+        {
+          "label": "大文件传输工具",
+          "url": "https://pan.quark.cn/s/55e8afcaea6d",
+          "code": ""
+        },
+        {
+          "label": "游戏系统优化",
+          "url": "https://pan.quark.cn/s/32a1dfb041d6",
+          "code": ""
+        },
+        {
+          "label": "geek卸载工具",
+          "url": "https://pan.quark.cn/s/49498060a1d8",
+          "code": ""
+        },
+        {
+          "label": "全平台下载",
+          "url": "https://pan.quark.cn/s/8f688d81930f",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-94期",
+      "order": 57,
+      "issue": "【94期】",
+      "title": "系统管理工具系统管理工具",
+      "summary": "系统管理工具系统管理工具",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "94期"
+      ],
+      "icon": "🛠️",
+      "link": "https://pan.quark.cn/s/84a47dac43d1",
+      "code": "",
+      "links": [
+        {
+          "label": "系统管理工具",
+          "url": "https://pan.quark.cn/s/84a47dac43d1",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-93期",
+      "order": 58,
+      "issue": "【93期】",
+      "title": "新版风灵月影整合工具",
+      "summary": "新版风灵月影整合工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "93期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/937deed40fdc",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/937deed40fdc",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-92期",
+      "order": 59,
+      "issue": "【92期】",
+      "title": "pdf全能工具",
+      "summary": "pdf全能工具PDF全能工具",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "92期"
+      ],
+      "icon": "📄",
+      "link": "https://pan.quark.cn/s/3e51e6ec8ad3",
+      "code": "",
+      "links": [
+        {
+          "label": "PDF全能工具",
+          "url": "https://pan.quark.cn/s/3e51e6ec8ad3",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-91期",
+      "order": 60,
+      "issue": "【91期】",
+      "title": "geek卸载工具geek卸载工具",
+      "summary": "geek卸载工具geek卸载工具",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "91期"
+      ],
+      "icon": "🔧",
+      "link": "https://pan.quark.cn/s/49498060a1d8",
+      "code": "",
+      "links": [
+        {
+          "label": "geek卸载工具",
+          "url": "https://pan.quark.cn/s/49498060a1d8",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-90期",
+      "order": 61,
+      "issue": "【90期】",
+      "title": "任务待办",
+      "summary": "任务待办每日任务清单",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "90期"
+      ],
+      "icon": "🔧",
+      "link": "https://pan.quark.cn/s/f18e79a7df42",
+      "code": "",
+      "links": [
+        {
+          "label": "每日任务清单",
+          "url": "https://pan.quark.cn/s/f18e79a7df42",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-89期",
+      "order": 62,
+      "issue": "【89期】",
+      "title": "亲测硬核软件",
+      "summary": "亲测硬核软件PDF全能工具   每日任务清单    geek卸载工具",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "89期"
+      ],
+      "icon": "📄",
+      "link": "https://pan.quark.cn/s/3e51e6ec8ad3",
+      "code": "",
+      "links": [
+        {
+          "label": "PDF全能工具",
+          "url": "https://pan.quark.cn/s/3e51e6ec8ad3",
+          "code": ""
+        },
+        {
+          "label": "每日任务清单",
+          "url": "https://pan.quark.cn/s/f18e79a7df42",
+          "code": ""
+        },
+        {
+          "label": "geek卸载工具",
+          "url": "https://pan.quark.cn/s/49498060a1d8",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-88期",
+      "order": 63,
+      "issue": "【88期】",
+      "title": "Steam入库管理",
+      "summary": "Steam入库管理点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "88期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/e78c5440e484",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/e78c5440e484",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-87期",
+      "order": 64,
+      "issue": "【87期】",
+      "title": "录屏软件",
+      "summary": "录屏软件点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "87期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.quark.cn/s/88c9a87b9fb5",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/88c9a87b9fb5",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-86期",
+      "order": 65,
+      "issue": "【86期】",
+      "title": "本地部署大模型",
+      "summary": "本地部署大模型点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "86期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/32afca7c500d",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/32afca7c500d",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-85期",
+      "order": 66,
+      "issue": "【85期】",
+      "title": "应用网站快捷启动",
+      "summary": "应用网站快捷启动点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "85期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/ac8f89711fd6",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/ac8f89711fd6",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-84期",
+      "order": 67,
+      "issue": "【84期】",
+      "title": "手机投屏工具",
+      "summary": "手机投屏工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "84期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.quark.cn/s/a43fee794fb7",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/a43fee794fb7",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-83期",
+      "order": 68,
+      "issue": "【83期】",
+      "title": "局域网文件互传工具",
+      "summary": "局域网文件互传工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "83期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/843e0cbabffe",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/843e0cbabffe",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-82期",
+      "order": 69,
+      "issue": "【82期】",
+      "title": "电脑必装软件",
+      "summary": "电脑必装软件图吧工具箱  idm  异地组网  风铃月影     流氓软件清理",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "82期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/2e65cee52f80",
+      "code": "",
+      "links": [
+        {
+          "label": "图吧工具箱",
+          "url": "https://pan.quark.cn/s/2e65cee52f80",
+          "code": ""
+        },
+        {
+          "label": "idm",
+          "url": "https://pan.quark.cn/s/72a60733ed77",
+          "code": ""
+        },
+        {
+          "label": "异地组网",
+          "url": "https://pan.quark.cn/s/a3725e0758b5",
+          "code": ""
+        },
+        {
+          "label": "风铃月影",
+          "url": "https://pan.quark.cn/s/271b149ed913",
+          "code": ""
+        },
+        {
+          "label": "流氓软件清理",
+          "url": "https://pan.quark.cn/s/627fac138ef8",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-81期",
+      "order": 70,
+      "issue": "【81期】",
+      "title": "实时翻译",
+      "summary": "实时翻译点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "81期"
+      ],
+      "icon": "📄",
+      "link": "https://pan.xunlei.com/s/VOyNidn5-0IUO_mnE62TnDPkA1?pwd=by9c#",
+      "code": "by9c",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOyNidn5-0IUO_mnE62TnDPkA1?pwd=by9c#",
+          "code": "by9c"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-80期",
+      "order": 71,
+      "issue": "【80期】",
+      "title": "电路仿真电路仿真",
+      "summary": "电路仿真电路仿真",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "80期"
+      ],
+      "icon": "🔧",
+      "link": "https://pan.quark.cn/s/5a8eca14ee44",
+      "code": "",
+      "links": [
+        {
+          "label": "电路仿真",
+          "url": "https://pan.quark.cn/s/5a8eca14ee44",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-79期",
+      "order": 72,
+      "issue": "【79期】",
+      "title": "刷题网站",
+      "summary": "刷题网站点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "79期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/5ceb61f6f550",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/5ceb61f6f550",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-78期",
+      "order": 73,
+      "issue": "【78期】",
+      "title": "IDM下载工具",
+      "summary": "IDM下载工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "78期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/72a60733ed77",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/72a60733ed77",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-77期",
+      "order": 74,
+      "issue": "【77期】",
+      "title": "电脑三款良心软件",
+      "summary": "电脑三款良心软件流氓软件清理     解压工具     DLL文件修复",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "77期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/627fac138ef8",
+      "code": "",
+      "links": [
+        {
+          "label": "流氓软件清理",
+          "url": "https://pan.quark.cn/s/627fac138ef8",
+          "code": ""
+        },
+        {
+          "label": "解压工具",
+          "url": "https://pan.quark.cn/s/f1c50f90aa24",
+          "code": ""
+        },
+        {
+          "label": "DLL文件修复",
+          "url": "https://pan.quark.cn/s/f88b229fc6e4",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-76期",
+      "order": 75,
+      "issue": "【76期】",
+      "title": "DLL文件修复工具",
+      "summary": "DLL文件修复工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "76期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/f88b229fc6e4",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/f88b229fc6e4",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-75期",
+      "order": 76,
+      "issue": "【75期】",
+      "title": "7—zip解压工具",
+      "summary": "7—zip解压工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "75期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/f1c50f90aa24",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/f1c50f90aa24",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-74期",
+      "order": 77,
+      "issue": "【74期】",
+      "title": "电脑下载神器网盘磁力",
+      "summary": "电脑下载神器网盘磁力点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "74期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/b3edc62f1865",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/b3edc62f1865",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-73期",
+      "order": 78,
+      "issue": "【73期】",
+      "title": "Windows系统故障修复神器",
+      "summary": "Windows系统故障修复神器点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "73期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/53eaf355b8bc",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/53eaf355b8bc",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-72期",
+      "order": 79,
+      "issue": "【72期】",
+      "title": "视频去水印",
+      "summary": "视频去水印点我下载     备用下载",
+      "category": "tools",
+      "type": "夸克网盘 / 迅雷网盘",
+      "tags": [
+        "夸克网盘",
+        "迅雷网盘",
+        "72期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.quark.cn/s/f7e8e8fbea19",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/f7e8e8fbea19",
+          "code": ""
+        },
+        {
+          "label": "备用下载",
+          "url": "https://pan.xunlei.com/s/VOxULySzKQoxQkd7n4jbTq3WA1?pwd=q8qu#",
+          "code": "q8qu"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-71期",
+      "order": 80,
+      "issue": "【71期】",
+      "title": "游戏汉化翻译",
+      "summary": "游戏汉化翻译点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "71期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/7b05d8d9fd13",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/7b05d8d9fd13",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-70期",
+      "order": 81,
+      "issue": "【70期】",
+      "title": "弹窗广告追溯源头",
+      "summary": "弹窗广告追溯源头点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "70期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/e1bdf8416179",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/e1bdf8416179",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-69期",
+      "order": 82,
+      "issue": "【69期】",
+      "title": "Python打包exe",
+      "summary": "Python打包exe点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "69期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/dd3bc8b792db",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/dd3bc8b792db",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-68期",
+      "order": 83,
+      "issue": "【68期】",
+      "title": "坤哥（Tools）工具箱",
+      "summary": "坤哥（Tools）工具箱点我下载  备用下载",
+      "category": "tools",
+      "type": "迅雷网盘 / 夸克网盘",
+      "tags": [
+        "迅雷网盘",
+        "夸克网盘",
+        "68期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.xunlei.com/s/VOx9-Yt-_J7Q6cxfJy1JPrLNA1?pwd=cf72#",
+      "code": "cf72",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOx9-Yt-_J7Q6cxfJy1JPrLNA1?pwd=cf72#",
+          "code": "cf72"
+        },
+        {
+          "label": "备用下载",
+          "url": "https://pan.quark.cn/s/1af66ba3d013",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-67期",
+      "order": 84,
+      "issue": "【67期】",
+      "title": "网络聚合工具",
+      "summary": "网络聚合工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "67期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/19edda1445b9",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/19edda1445b9",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-66期",
+      "order": 85,
+      "issue": "【66期】",
+      "title": "一套鼠标控制多台电脑",
+      "summary": "一套鼠标控制多台电脑点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "66期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/48e8db35748b",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/48e8db35748b",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-65期",
+      "order": 86,
+      "issue": "【65期】",
+      "title": "拖拽式自动化工具",
+      "summary": "拖拽式自动化工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "65期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/54bddb0be87f",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/54bddb0be87f",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-64期",
+      "order": 87,
+      "issue": "【64期】",
+      "title": "本地离线抠图",
+      "summary": "本地离线抠图点我下载  备用下载",
+      "category": "tools",
+      "type": "迅雷网盘 / 夸克网盘",
+      "tags": [
+        "迅雷网盘",
+        "夸克网盘",
+        "64期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.xunlei.com/s/VOwgJagKzArrVfONLQ8RSTYVA1?pwd=8dgi#",
+      "code": "8dgi",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOwgJagKzArrVfONLQ8RSTYVA1?pwd=8dgi#",
+          "code": "8dgi"
+        },
+        {
+          "label": "备用下载",
+          "url": "https://pan.quark.cn/s/8f6406855519",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-63期",
+      "order": 88,
+      "issue": "【63期】",
+      "title": "试卷下载工具",
+      "summary": "试卷下载工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "63期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/7824a8f83e2c",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/7824a8f83e2c",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-62期",
+      "order": 89,
+      "issue": "【62期】",
+      "title": "驱动更新程序管理",
+      "summary": "驱动更新程序管理点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "62期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/d6788d80fb7f",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/d6788d80fb7f",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-61期",
+      "order": 90,
+      "issue": "【61期】",
+      "title": "3A游戏下载工具",
+      "summary": "3A游戏下载工具点我下载    备用下载",
+      "category": "tools",
+      "type": "夸克网盘 / 迅雷网盘",
+      "tags": [
+        "夸克网盘",
+        "迅雷网盘",
+        "61期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/1064b47aeee8",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/1064b47aeee8",
+          "code": ""
+        },
+        {
+          "label": "备用下载",
+          "url": "https://pan.xunlei.com/s/VOwk9jd-Y6fiuov72VlDts4cA1?pwd=s2w8#",
+          "code": "s2w8"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-60期",
+      "order": 91,
+      "issue": "【60期】",
+      "title": "全格式转换工具",
+      "summary": "全格式转换工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "60期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/f12aa18c506f",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/f12aa18c506f",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-59期",
+      "order": 92,
+      "issue": "【59期】",
+      "title": "C盘智能清理",
+      "summary": "C盘智能清理点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "59期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/5633e044c4c1",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/5633e044c4c1",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-58期",
+      "order": 93,
+      "issue": "【58期】",
+      "title": "手机数据恢复工具",
+      "summary": "手机数据恢复工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "58期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/bdc31d5ddbec",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/bdc31d5ddbec",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-57期",
+      "order": 94,
+      "issue": "【57期】",
+      "title": "Mineradio音乐播放器",
+      "summary": "Mineradio音乐播放器点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "57期"
+      ],
+      "icon": "🎵",
+      "link": "https://pan.quark.cn/s/afd152b4f7e7",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/afd152b4f7e7",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-56期",
+      "order": 95,
+      "issue": "【56期】",
+      "title": "lndex.TTX声音克隆软件",
+      "summary": "lndex.TTX声音克隆软件点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "56期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/9af07d1ef21d",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/9af07d1ef21d",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-55期",
+      "order": 96,
+      "issue": "【55期】",
+      "title": "网络叠加工具",
+      "summary": "网络叠加工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "55期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/d1f708a545d6",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/d1f708a545d6",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-54期",
+      "order": 97,
+      "issue": "【54期】",
+      "title": "大文件传输工具",
+      "summary": "大文件传输工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "54期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/55e8afcaea6d",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/55e8afcaea6d",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-53期",
+      "order": 98,
+      "issue": "【53期】",
+      "title": "一键解除文件占用锁定",
+      "summary": "一键解除文件占用锁定文件粉碎",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "53期"
+      ],
+      "icon": "🔧",
+      "link": "https://pan.quark.cn/s/8b77e5127f61",
+      "code": "",
+      "links": [
+        {
+          "label": "文件粉碎",
+          "url": "https://pan.quark.cn/s/8b77e5127f61",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-52期",
+      "order": 99,
+      "issue": "【52期】",
+      "title": "官方系统高速下载工具",
+      "summary": "官方系统高速下载工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "52期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/864b6007d1eb",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/864b6007d1eb",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-51期",
+      "order": 100,
+      "issue": "【51期】",
+      "title": "windows系统开荒工具箱",
+      "summary": "windows系统开荒工具箱点我下载    备用下载",
+      "category": "tools",
+      "type": "夸克网盘 / 迅雷网盘",
+      "tags": [
+        "夸克网盘",
+        "迅雷网盘",
+        "51期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/7a288f07d85a",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/7a288f07d85a",
+          "code": ""
+        },
+        {
+          "label": "备用下载",
+          "url": "https://pan.xunlei.com/s/VOviygvlqS9iOl1Ex7zhll-KA1?pwd=m3i7#",
+          "code": "m3i7"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-50期",
+      "order": 101,
+      "issue": "【50期】",
+      "title": "Windows和Office系统部署",
+      "summary": "Windows和Office系统部署点我下载      备用下载",
+      "category": "tools",
+      "type": "夸克网盘 / 迅雷网盘",
+      "tags": [
+        "夸克网盘",
+        "迅雷网盘",
+        "50期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/62c43df5fda9",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/62c43df5fda9",
+          "code": ""
+        },
+        {
+          "label": "备用下载",
+          "url": "https://pan.xunlei.com/s/VOvizQivhSbq8nQzTsmNaKKtA1?pwd=epr6#",
+          "code": "epr6"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-49期",
+      "order": 102,
+      "issue": "【49期】",
+      "title": "C盘安全清理工具",
+      "summary": "C盘安全清理工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "49期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/a7551af3b65c",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/a7551af3b65c",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-48期",
+      "order": 103,
+      "issue": "【48期】",
+      "title": "自动点击工具",
+      "summary": "自动点击工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "48期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/2356252986b1",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/2356252986b1",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-47期",
+      "order": 104,
+      "issue": "【47期】",
+      "title": "ACE降级网络环境异常重塑",
+      "summary": "ACE降级网络环境异常重塑点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "47期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/40e8a0e07a2a",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/40e8a0e07a2a",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-47期-2",
+      "order": 105,
+      "issue": "【47期】",
+      "title": "万能搜索工具",
+      "summary": "万能搜索工具点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "47期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.xunlei.com/s/VOv4ij_pCs_LEsJGpnNFCc2eA1?pwd=7bpc#",
+      "code": "7bpc",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOv4ij_pCs_LEsJGpnNFCc2eA1?pwd=7bpc#",
+          "code": "7bpc"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-46期",
+      "order": 106,
+      "issue": "【46期】",
+      "title": "图吧工具箱",
+      "summary": "图吧工具箱点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "46期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/2e65cee52f80",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/2e65cee52f80",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-45期",
+      "order": 107,
+      "issue": "【45期】",
+      "title": "驱动总裁纯净版",
+      "summary": "驱动总裁纯净版点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "45期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/2c0728fbc9fd",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/2c0728fbc9fd",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-44期",
+      "order": 108,
+      "issue": "【44期】",
+      "title": "驱动更新管理",
+      "summary": "驱动更新管理点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "44期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/285a276e89ed",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/285a276e89ed",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-43期",
+      "order": 109,
+      "issue": "【43期】",
+      "title": "word文档排版工具",
+      "summary": "word文档排版工具点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "43期"
+      ],
+      "icon": "📄",
+      "link": "https://pan.xunlei.com/s/VOul23FpqdBRF3p13A109P8SA1?pwd=hckj#",
+      "code": "hckj",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOul23FpqdBRF3p13A109P8SA1?pwd=hckj#",
+          "code": "hckj"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-42期",
+      "order": 110,
+      "issue": "【42期】",
+      "title": "异地组网联机",
+      "summary": "异地组网联机点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "42期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/2a518abf660b",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/2a518abf660b",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-41期",
+      "order": 111,
+      "issue": "【41期】",
+      "title": "U盘修复工具",
+      "summary": "U盘修复工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "41期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/7144e7e2ba0e",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/7144e7e2ba0e",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-40期",
+      "order": 112,
+      "issue": "【40期】",
+      "title": "视频多语种自动翻译",
+      "summary": "视频多语种自动翻译点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "40期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.quark.cn/s/488bcb2ef0ec",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/488bcb2ef0ec",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-39期",
+      "order": 113,
+      "issue": "【39期】",
+      "title": "游戏mod安装工具",
+      "summary": "游戏mod安装工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "39期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/4f6b1731c034",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/4f6b1731c034",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-38期",
+      "order": 114,
+      "issue": "【38期】",
+      "title": "ai文档排版工具",
+      "summary": "ai文档排版工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "38期"
+      ],
+      "icon": "📄",
+      "link": "https://pan.quark.cn/s/87b0caeb364d",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/87b0caeb364d",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-37期",
+      "order": 115,
+      "issue": "【37期】",
+      "title": "电脑全能工具箱",
+      "summary": "电脑全能工具箱点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "37期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/cb497ffd4ad2",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/cb497ffd4ad2",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-36期",
+      "order": 116,
+      "issue": "【36期】",
+      "title": "视频下载工具",
+      "summary": "视频下载工具点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "36期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.xunlei.com/s/VOtid2enWM4sF3C4U55igPLqA1?pwd=3ipx#",
+      "code": "3ipx",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOtid2enWM4sF3C4U55igPLqA1?pwd=3ipx#",
+          "code": "3ipx"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-35期",
+      "order": 117,
+      "issue": "【35期】",
+      "title": "共享打印机修复工具",
+      "summary": "共享打印机修复工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "35期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/c67e821e0592",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/c67e821e0592",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-34期",
+      "order": 118,
+      "issue": "【34期】",
+      "title": "网盘解析工具",
+      "summary": "网盘解析工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "34期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/33d3c5b17b1a",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/33d3c5b17b1a",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-33期",
+      "order": 119,
+      "issue": "【33期】",
+      "title": "异地组网联机工具",
+      "summary": "异地组网联机工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "33期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/8fa69455d186",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/8fa69455d186",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-32期",
+      "order": 120,
+      "issue": "【32期】",
+      "title": "PDF处理工具",
+      "summary": "PDF处理工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "32期"
+      ],
+      "icon": "📄",
+      "link": "https://pan.quark.cn/s/1b03b650513d",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/1b03b650513d",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-31期",
+      "order": 121,
+      "issue": "【31期】",
+      "title": "windows系统优化工具",
+      "summary": "windows系统优化工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "31期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/96acb88c7f8c",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/96acb88c7f8c",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-30期",
+      "order": 122,
+      "issue": "【30期】",
+      "title": "电脑录屏软件",
+      "summary": "电脑录屏软件点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "30期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.quark.cn/s/61f40dbea879",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/61f40dbea879",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-29期",
+      "order": 123,
+      "issue": "【29期】",
+      "title": "PDF处理工具",
+      "summary": "PDF处理工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "29期"
+      ],
+      "icon": "📄",
+      "link": "https://pan.quark.cn/s/4b2fc44f491a",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/4b2fc44f491a",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-28期",
+      "order": 124,
+      "issue": "【28期】",
+      "title": "电脑装机模拟器",
+      "summary": "电脑装机模拟器点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "28期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.xunlei.com/s/VOspr2AGU-erPy59fsoYNyOUA1?pwd=dg7s#",
+      "code": "dg7s",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOspr2AGU-erPy59fsoYNyOUA1?pwd=dg7s#",
+          "code": "dg7s"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-27期",
+      "order": 125,
+      "issue": "【27期】",
+      "title": "局域网投屏工具",
+      "summary": "局域网投屏工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "27期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.quark.cn/s/9ec7a8088d5a",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/9ec7a8088d5a",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-26期",
+      "order": 126,
+      "issue": "【26期】",
+      "title": "离线工具箱",
+      "summary": "离线工具箱点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "26期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/36b8853c6502",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/36b8853c6502",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-25期",
+      "order": 127,
+      "issue": "【25期】",
+      "title": "动漫gh国",
+      "summary": "动漫gh国点我下载     备用下载",
+      "category": "tools",
+      "type": "迅雷网盘 / 夸克网盘",
+      "tags": [
+        "迅雷网盘",
+        "夸克网盘",
+        "25期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.xunlei.com/s/VOsWZokXve3yysy5O7W-vsQ2A1?pwd=m3r4#",
+      "code": "m3r4",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOsWZokXve3yysy5O7W-vsQ2A1?pwd=m3r4#",
+          "code": "m3r4"
+        },
+        {
+          "label": "备用下载",
+          "url": "https://pan.quark.cn/s/60d46ff94fe4",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-24期",
+      "order": 128,
+      "issue": "【24期】",
+      "title": "动漫角色教学习",
+      "summary": "动漫角色教学习点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "24期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.xunlei.com/s/VOsQhYXueqXUppDvbSQi4c5nA1?pwd=87p6#",
+      "code": "87p6",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOsQhYXueqXUppDvbSQi4c5nA1?pwd=87p6#",
+          "code": "87p6"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-23期",
+      "order": 129,
+      "issue": "【23期】",
+      "title": "整理的各种游戏资源感兴趣可以看看",
+      "summary": "整理的各种游戏资源感兴趣可以看看点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "23期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.xunlei.com/s/VOsMM6K32gC6aoRTL87SXH7LA1?pwd=pgye#",
+      "code": "pgye",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOsMM6K32gC6aoRTL87SXH7LA1?pwd=pgye#",
+          "code": "pgye"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-22期",
+      "order": 130,
+      "issue": "【22期】",
+      "title": "彻底粉碎电脑流氓软件",
+      "summary": "彻底粉碎电脑流氓软件点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "22期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/627fac138ef8",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/627fac138ef8",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-21期",
+      "order": 131,
+      "issue": "【21期】",
+      "title": "鼠标连点",
+      "summary": "鼠标连点点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "21期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/90e5d8848451",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/90e5d8848451",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-20期",
+      "order": 132,
+      "issue": "【20期】",
+      "title": "Windows X系统",
+      "summary": "Windows  X系统点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "20期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/8d5b3b95d11e",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/8d5b3b95d11e",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-19期",
+      "order": 133,
+      "issue": "【19期】",
+      "title": "重启还原工具",
+      "summary": "重启还原工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "19期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/d255d301aa95",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/d255d301aa95",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-18期",
+      "order": 134,
+      "issue": "【18期】",
+      "title": "异地组网",
+      "summary": "异地组网点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "18期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/a3725e0758b5",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/a3725e0758b5",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-17期",
+      "order": 135,
+      "issue": "【17期】",
+      "title": "网盘游戏加速工具",
+      "summary": "网盘游戏加速工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "17期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/d87efe52b3c0",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/d87efe52b3c0",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-16期",
+      "order": 136,
+      "issue": "【16期】",
+      "title": "windows超级管理器",
+      "summary": "windows超级管理器点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "16期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/611eca9289b1",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/611eca9289b1",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-15期",
+      "order": 137,
+      "issue": "【15期】",
+      "title": "游戏下载工具蘑菇",
+      "summary": "游戏下载工具蘑菇点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "15期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/97b00f3efe91",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/97b00f3efe91",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-14期",
+      "order": 138,
+      "issue": "【14期】",
+      "title": "游戏画质助手",
+      "summary": "游戏画质助手点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "14期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/3d7a88b4d178",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/3d7a88b4d178",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-13期",
+      "order": 139,
+      "issue": "【13期】",
+      "title": "Chat gpt生图",
+      "summary": "Chat gpt生图点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "13期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.xunlei.com/s/VOrwl76C01il3lOQM-5K9QNdA1?pwd=cwxx#",
+      "code": "cwxx",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOrwl76C01il3lOQM-5K9QNdA1?pwd=cwxx#",
+          "code": "cwxx"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-12期",
+      "order": 140,
+      "issue": "【12期】",
+      "title": "风铃月影修改器",
+      "summary": "风铃月影修改器点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "12期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/271b149ed913",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/271b149ed913",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-11期",
+      "order": 141,
+      "issue": "【11期】",
+      "title": "游戏汉化工具",
+      "summary": "游戏汉化工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "11期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/450629a133c5",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/450629a133c5",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-10期",
+      "order": 142,
+      "issue": "【10期】",
+      "title": "WPS永久激活",
+      "summary": "WPS永久激活点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "10期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/01132214a232",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/01132214a232",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-9期",
+      "order": 143,
+      "issue": "【9期】",
+      "title": "游戏优化工具",
+      "summary": "游戏优化工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "9期"
+      ],
+      "icon": "🎮",
+      "link": "https://pan.quark.cn/s/32a1dfb041d6",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/32a1dfb041d6",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-8期",
+      "order": 144,
+      "issue": "【8期】",
+      "title": "电脑下载工具",
+      "summary": "电脑下载工具点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "8期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/15c26914bd0c",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/15c26914bd0c",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-7期",
+      "order": 145,
+      "issue": "【7期】",
+      "title": "闪电擦除",
+      "summary": "闪电擦除 点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "7期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/3d6a7b56d549",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/3d6a7b56d549",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-6期",
+      "order": 146,
+      "issue": "【6期】",
+      "title": "拼豆图纸生成器",
+      "summary": "拼豆图纸生成器点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "6期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/4bdc6072fde0",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/4bdc6072fde0",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-5期",
+      "order": 147,
+      "issue": "【5期】",
+      "title": "笔趣阁橙色版",
+      "summary": "笔趣阁橙色版点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "5期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/2feb907c7cf0",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/2feb907c7cf0",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-4期",
+      "order": 148,
+      "issue": "【4期】",
+      "title": "从0教自媒体工具",
+      "summary": "从0教自媒体工具点我下载",
+      "category": "tools",
+      "type": "飞书文档",
+      "tags": [
+        "飞书文档",
+        "4期"
+      ],
+      "icon": "📦",
+      "link": "https://ycnbxu1yunmz.feishu.cn/wiki/DzuAwwlaMigNB8kYWiDcd4Fznxf?from=from_copylink",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://ycnbxu1yunmz.feishu.cn/wiki/DzuAwwlaMigNB8kYWiDcd4Fznxf?from=from_copylink",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-3期",
+      "order": 149,
+      "issue": "【3期】",
+      "title": "一键捕捉全网热点",
+      "summary": "一键捕捉全网热点点我下载",
+      "category": "tools",
+      "type": "飞书文档",
+      "tags": [
+        "飞书文档",
+        "3期"
+      ],
+      "icon": "📦",
+      "link": "https://ycnbxu1yunmz.feishu.cn/wiki/DzuAwwlaMigNB8kYWiDcd4Fznxf?from=from_copylink",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://ycnbxu1yunmz.feishu.cn/wiki/DzuAwwlaMigNB8kYWiDcd4Fznxf?from=from_copylink",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-2期",
+      "order": 150,
+      "issue": "【2期】",
+      "title": "剪映破解版",
+      "summary": "剪映破解版点我下载",
+      "category": "tools",
+      "type": "迅雷网盘",
+      "tags": [
+        "迅雷网盘",
+        "2期"
+      ],
+      "icon": "🎬",
+      "link": "https://pan.xunlei.com/s/VOrwg4L9QOdgNtIEAYco8t4-A1?pwd=sq6u",
+      "code": "sq6u",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.xunlei.com/s/VOrwg4L9QOdgNtIEAYco8t4-A1?pwd=sq6u",
+          "code": "sq6u"
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-1期",
+      "order": 151,
+      "issue": "【1期】",
+      "title": "windows系统垃圾清理",
+      "summary": "windows系统垃圾清理点我下载",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "1期"
+      ],
+      "icon": "📦",
+      "link": "https://pan.quark.cn/s/3dfda04759a1",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/3dfda04759a1",
+          "code": ""
+        }
+      ],
+      "price": "先转存，随时失效",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "feige-ai-pack",
+      "order": -1,
+      "issue": "AI工具",
+      "title": "全AI破甲工具包【免费的】",
+      "summary": "AI工具：全AI破甲工具包：点我下载【免费的】",
+      "category": "tools",
+      "type": "夸克网盘",
+      "tags": [
+        "夸克网盘",
+        "AI工具",
+        "免费"
+      ],
+      "icon": "✨",
+      "link": "https://pan.quark.cn/s/6be7aa26af5e",
+      "code": "",
+      "links": [
+        {
+          "label": "点我下载",
+          "url": "https://pan.quark.cn/s/6be7aa26af5e",
+          "code": ""
+        }
+      ],
+      "price": "免费",
+      "updatedAt": "2026-12-25",
+      "platforms": [
+        "web",
+        "windows"
+      ],
+      "pinned": true
+    }
+  ]
+}

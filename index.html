@@ -1,0 +1,1015 @@
+<!doctype html>
+<html lang="zh-CN" data-page-node-id="qNFqOD4rCHFeQanNvom2h5">
+<head data-page-node-id="eR0ZW6oeGtoMkhFq0c0ne7">
+  <meta charset="UTF-8" data-page-node-id="tLmJvKxsh44aehjuAxtnKx" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" data-page-node-id="uwHJDt5WUSWnD3UnJgYJtP" />
+  <meta name="description" content="收录持续更新的工具软件与创业项目资源，打开即用，全站搜索秒级响应。" data-page-node-id="CmuKwdi3CvLMmJAf0kE9jc" />
+  <meta name="theme-color" content="#fbfaf7" data-page-node-id="OFMZmlqRJWdw1C0Xyfxnry" />
+  <meta name="format-detection" content="telephone=no" data-page-node-id="FP5h09CRsLEeQb42QDsmuY" />
+  <meta name="apple-mobile-web-app-capable" content="yes" data-page-node-id="eS4v7zOTh5ALLJpVZhhnIY" />
+  <title>白哥工具箱 - 工具软件 · 创业项目</title>
+  <script>
+    ;(function () {
+      if (/MicroMessenger/i.test(navigator.userAgent)) document.documentElement.classList.add('is-wechat');
+      try {
+        var saved = localStorage.getItem('toolbox-theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <style>html{background:#fbfaf7}html[data-theme='dark']{background:#0a1017}</style>
+  <style id="inline-style">:root {
+  --layout-width: 1140px;
+  --body-bg: radial-gradient(circle at top right, #ffddcc52, transparent 24%), linear-gradient(180deg, #fbfaf7 0%, #f6f3ee 100%);
+  --color-paper: #faf8f3;
+  --color-paper-strong: #fff;
+  --color-ink-strong: #121a22;
+  --color-ink-mid: #384654;
+  --color-ink-soft: #78828d;
+  --color-line: #121a221a;
+  --color-header-bg: #faf8f3db;
+  --color-surface-soft: #ffffffad;
+  --color-surface: #fffc;
+  --color-surface-strong: #ffffffeb;
+  --color-control-bg: #ffffffd1;
+  --color-control-border: #121a2214;
+  --color-control-shadow: 0 14px 28px #121a2214;
+  --color-card-border: #121a2214;
+  --color-card-shadow: 0 18px 36px #121a220f;
+  --color-card-shadow-strong: 0 32px 80px #0e141b2e;
+  --color-overlay: #0e141b5c;
+  --color-tag-bg: #121a220d;
+  --color-chip-muted: #121a2214;
+  --button-glow: #5786ff2e;
+  --color-accent-strong: #0f5d8f;
+  --color-accent-warm: #e0702f;
+  --banner-warm-bg: linear-gradient(135deg, #ffdacdf0, #cde8fae6);
+  --banner-ocean-bg: linear-gradient(135deg, #deeaf5f5, #d6ede5eb);
+  --banner-mist-bg: linear-gradient(135deg, #ede6f4f5, #dce8f4eb);
+  --banner-chip-bg: #ffffff7a;
+  --tone-ai-bg: linear-gradient(135deg, #ffdacdfa, #cbe8f7f0);
+  --tone-tools-bg: linear-gradient(135deg, #dde8f4fa, #dbebe3f0);
+  --tone-business-bg: linear-gradient(135deg, #efe2f4fa, #ece6ddf0);
+  --tone-all-bg: linear-gradient(135deg, #ffe5d4fa, #d9e8fbf0);
+  --search-btn: linear-gradient(#5f90ff, #4b76dd);
+  --search-btn-shadow: 0 12px 24px #4b76dd38;
+  --header-glow: radial-gradient(ellipse 360px 96px at 18% 0%, #ffd57a2e, transparent 70%), radial-gradient(ellipse 520px 110px at 58% -18px, #74a8ff1f, transparent 72%);
+  --glass-bg: rgba(255, 255, 255, .72);
+  --glass-card: rgba(255, 255, 255, .56);
+  --glass-border: rgba(255, 255, 255, .85);
+  --glass-line: rgba(18, 26, 34, .09);
+  --glass-btn: rgba(255, 255, 255, .62);
+  --glass-btn-strong: linear-gradient(180deg, #ffffff, #e9edf2);
+  --glass-ink: #121a22;
+  --glass-muted: #5f6b78;
+  --glass-mask: rgba(244, 242, 237, .42);
+  --ui-glass: rgba(255, 255, 255, .56);
+  --ui-glass-strong: rgba(255, 255, 255, .72);
+  --ui-glass-stroke: rgba(255, 255, 255, .78);
+  --ui-glass-shadow: 0 10px 30px rgba(31, 45, 64, .08);
+  --ui-glass-blur: 18px;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --body-bg: radial-gradient(circle at top center, #6d95ff2e, transparent 28%), linear-gradient(180deg, #0a1017 0%, #0d141d 100%);
+  --color-paper: #0b1117;
+  --color-paper-strong: #101923;
+  --color-ink-strong: #eef4fb;
+  --color-ink-mid: #c7d1db;
+  --color-ink-soft: #92a1b1;
+  --color-line: #e0eaf41f;
+  --color-header-bg: #080c12c7;
+  --color-surface-soft: #ffffff0a;
+  --color-surface: #121a24d1;
+  --color-surface-strong: #131d27f0;
+  --color-control-bg: #0f1721e0;
+  --color-control-border: #d9e5f11f;
+  --color-control-shadow: 0 18px 40px #00000059;
+  --color-card-border: #d9e5f11a;
+  --color-card-shadow: 0 24px 48px #00000047;
+  --color-card-shadow-strong: 0 36px 96px #0000006b;
+  --color-overlay: #03070c94;
+  --color-tag-bg: #ffffff12;
+  --color-chip-muted: #ffffff14;
+  --button-glow: #74a3ff38;
+  --color-accent-strong: #7dc2ff;
+  --color-accent-warm: #ffb26f;
+  --banner-warm-bg: linear-gradient(135deg, #542a1dfa, #1d3450f2);
+  --banner-ocean-bg: linear-gradient(135deg, #1d314af5, #123a36eb);
+  --banner-mist-bg: linear-gradient(135deg, #342949f5, #1e2f46eb);
+  --banner-chip-bg: #ffffff14;
+  --tone-ai-bg: linear-gradient(135deg, #4c2920f5, #1c3648eb);
+  --tone-tools-bg: linear-gradient(135deg, #192d40f5, #173831eb);
+  --tone-business-bg: linear-gradient(135deg, #342744f5, #2f2a23eb);
+  --tone-all-bg: linear-gradient(135deg, #4c2c20f5, #1c3448eb);
+  --search-btn: linear-gradient(#6b9bff, #4f7be4);
+  --search-btn-shadow: 0 12px 28px #00000055;
+  --header-glow: radial-gradient(ellipse 360px 96px at 18% 0%, #6d95ff2e, transparent 70%), radial-gradient(ellipse 520px 110px at 58% -18px, #74a8ff1f, transparent 72%);
+  --glass-bg: rgba(20, 27, 36, .68);
+  --glass-card: rgba(8, 12, 18, .52);
+  --glass-border: rgba(255, 255, 255, .14);
+  --glass-line: rgba(255, 255, 255, .1);
+  --glass-btn: rgba(255, 255, 255, .08);
+  --glass-btn-strong: linear-gradient(180deg, #f8fafc, #d7dce3);
+  --glass-ink: #f2f6fb;
+  --glass-muted: #9faab8;
+  --glass-mask: rgba(3, 7, 12, .58);
+  --ui-glass: rgba(255, 255, 255, .07);
+  --ui-glass-strong: rgba(255, 255, 255, .11);
+  --ui-glass-stroke: rgba(255, 255, 255, .14);
+  --ui-glass-shadow: 0 14px 36px rgba(0, 0, 0, .28);
+  --ui-glass-blur: 18px;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  color: var(--color-ink-strong);
+  background: var(--body-bg);
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(420px circle at 12% 18%, rgba(255, 196, 150, .42), transparent 70%),
+    radial-gradient(460px circle at 88% 26%, rgba(150, 200, 255, .38), transparent 70%),
+    radial-gradient(380px circle at 55% 82%, rgba(190, 170, 255, .28), transparent 70%);
+}
+:root[data-theme='dark'] body::before {
+  background:
+    radial-gradient(420px circle at 12% 18%, rgba(255, 140, 90, .16), transparent 70%),
+    radial-gradient(460px circle at 88% 26%, rgba(90, 150, 255, .18), transparent 70%),
+    radial-gradient(380px circle at 55% 82%, rgba(150, 110, 255, .14), transparent 70%);
+}
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+:focus-visible { outline: 2px solid #5f90ff; outline-offset: 3px; }
+.container { width: min(100% - 40px, var(--layout-width)); margin-inline: auto; }
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 60;
+  background: var(--ui-glass-strong);
+  -webkit-backdrop-filter: blur(var(--ui-glass-blur)) saturate(1.35);
+  backdrop-filter: blur(var(--ui-glass-blur)) saturate(1.35);
+  border-bottom: 1px solid var(--ui-glass-stroke);
+}
+.header-inner {
+  min-height: 66px;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 20px;
+}
+.brand-home-link { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+.brand-mark {
+  width: 40px; height: 40px; border-radius: 12px; flex: 0 0 auto;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 20px; line-height: 1;
+  background: linear-gradient(135deg, #11181f, #24313d);
+  box-shadow: 0 10px 22px #11181f29, 0 0 0 1px #ffdc9647, 0 0 24px #ffc55d2e;
+}
+.brand-block { display: flex; flex-direction: column; min-width: 0; }
+.brand-block strong { font-size: .98rem; font-weight: 650; letter-spacing: .01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand-slogan { font-size: .72rem; color: var(--color-ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.header-actions { display: flex; align-items: center; gap: 10px; }
+.header-nav { display: flex; align-items: center; gap: 4px; }
+.nav-link {
+  border: 0; background: transparent; padding: 8px 13px; border-radius: 10px; font-size: .86rem; font-weight: 550;
+  color: var(--color-ink-mid); transition: background .2s, color .2s;
+}
+.nav-link:hover, .nav-link.active { background: var(--color-chip-muted); color: var(--color-ink-strong); }
+.icon-btn {
+  width: 38px; height: 38px; border-radius: 11px; display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--color-control-border); background: var(--color-control-bg); font-size: 16px;
+  transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+.icon-btn:hover { transform: translateY(-1px); border-color: #5f90ff66; box-shadow: 0 6px 16px #121a2214; }
+.home-btn {
+  width: auto; height: 28px; padding: 0 9px; gap: 4px; border-radius: 9px;
+  font-size: .72rem; font-weight: 650; color: var(--color-ink-mid);
+  background: rgba(255, 255, 255, .48); border: 1px solid rgba(255, 255, 255, .72);
+  box-shadow: 0 4px 12px rgba(18, 26, 34, .06);
+  -webkit-backdrop-filter: blur(12px) saturate(1.4); backdrop-filter: blur(12px) saturate(1.4);
+}
+.home-btn .home-ico { font-size: .92rem; line-height: 1; }
+.home-btn:hover { transform: none; border-color: #5f90ff66; color: var(--color-accent-strong); }
+:root[data-theme='dark'] .home-btn {
+  background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .18);
+  color: var(--color-ink-strong); box-shadow: none;
+}
+.header-search {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 12px;
+  border-radius: 11px; border: 1px solid var(--color-control-border); background: var(--color-control-bg);
+  font-size: .82rem; color: var(--color-ink-soft); transition: width .3s, border-color .2s;
+}
+.header-search:hover { border-color: #5f90ff66; color: var(--color-ink-strong); }
+.header-search kbd { font-size: .7rem; padding: 1px 5px; border-radius: 5px; background: var(--color-chip-muted); font-family: inherit; }
+
+/* ---------- Update toast ---------- */
+.update-toast {
+  position: fixed; top: 78px; left: 50%; transform: translate(-50%, -18px); z-index: 90;
+  display: flex; align-items: center; gap: 12px; padding: 10px 14px 10px 16px;
+  border-radius: 14px; background: var(--color-surface-strong); border: 1px solid #5f90ff55;
+  box-shadow: var(--color-card-shadow-strong); font-size: .84rem;
+  opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s;
+  max-width: calc(100vw - 32px);
+}
+.update-toast.show { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+.update-dot { width: 8px; height: 8px; border-radius: 50%; background: #4b76dd; box-shadow: 0 0 0 4px #4b76dd2e; flex: 0 0 auto; }
+.update-btn { border: 0; border-radius: 9px; padding: 6px 12px; background: var(--search-btn); color: #fff; font-size: .78rem; font-weight: 650; white-space: nowrap; }
+.update-close { border: 0; background: none; color: var(--color-ink-soft); font-size: 1.1rem; padding: 0 2px; line-height: 1; }
+
+/* ---------- Hero with centered search ---------- */
+.hero { padding: 56px 0 30px; text-align: center; }
+.hero-pill {
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+  border: 1px solid var(--ui-glass-stroke); background: var(--ui-glass);
+  -webkit-backdrop-filter: blur(12px) saturate(1.3); backdrop-filter: blur(12px) saturate(1.3);
+  font-size: .76rem; color: var(--color-ink-mid); box-shadow: var(--ui-glass-shadow);
+}
+.hero-pill .live { width: 7px; height: 7px; border-radius: 50%; background: #36b37e; box-shadow: 0 0 0 4px #36b37e26; }
+.hero h1 {
+  margin: 20px auto 10px; font-size: clamp(1.9rem, 4vw, 3.05rem); line-height: 1.22; letter-spacing: -.02em;
+  font-weight: 780; max-width: 820px;
+  background: linear-gradient(100deg, var(--color-ink-strong) 35%, #4b76dd 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+:root[data-theme='dark'] .hero h1 { background: linear-gradient(100deg, var(--color-ink-strong) 40%, #7dc2ff 100%); -webkit-background-clip: text; background-clip: text; }
+.hero-sub { margin: 0 auto 30px; max-width: 620px; font-size: clamp(.9rem, 1.5vw, 1rem); line-height: 1.7; color: var(--color-ink-soft); }
+
+/* The centered search box — required focal point on both desktop and mobile */
+.centered-search {
+  width: min(100%, 720px); margin: 0 auto; position: relative; z-index: 5;
+}
+.search-form-shell {
+  display: flex; align-items: center; gap: 12px; min-height: 62px; padding: 7px 8px 7px 20px;
+  border-radius: 18px; border: 1px solid var(--ui-glass-stroke);
+  background: var(--ui-glass-strong);
+  -webkit-backdrop-filter: blur(22px) saturate(1.4); backdrop-filter: blur(22px) saturate(1.4);
+  box-shadow: var(--ui-glass-shadow), inset 0 1px #ffffff55;
+  transition: border-color .25s, box-shadow .25s, transform .25s;
+}
+.search-form-shell:focus-within {
+  border-color: #5f90ff99;
+  box-shadow: 0 22px 52px #4b76dd2e, 0 0 0 4px #5f90ff1f, inset 0 1px #ffffff38;
+  transform: translateY(-1px);
+}
+.search-field-icon { flex: 0 0 auto; color: var(--color-ink-soft); font-size: 18px; display: inline-flex; }
+.centered-search input {
+  flex: 1 1 auto; min-width: 0; border: 0; outline: 0; background: transparent;
+  font-size: 1rem; color: var(--color-ink-strong); padding: 10px 0;
+}
+.centered-search input::placeholder { color: var(--color-ink-soft); opacity: .85; }
+.search-clear {
+  flex: 0 0 auto; border: 0; background: var(--color-chip-muted); border-radius: 50%;
+  width: 26px; height: 26px; line-height: 1; color: var(--color-ink-mid); display: none;
+}
+.search-clear.show { display: inline-flex; align-items: center; justify-content: center; }
+.search-submit {
+  flex: 0 0 auto; min-height: 48px; padding: 0 26px; border-radius: 14px; border: 1px solid #4e7ce938;
+  background: var(--search-btn); color: #fff; font-size: .92rem; font-weight: 700; letter-spacing: .02em;
+  box-shadow: var(--search-btn-shadow); transition: transform .2s, filter .2s;
+}
+.search-submit:hover { filter: brightness(1.05); transform: translateY(-1px); }
+.search-submit:active { transform: translateY(0); }
+
+/* ---------- Quick categories ---------- */
+.quick-switch { margin: 26px auto 0; max-width: 720px; }
+.quick-switch-scroll { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.quick-category-chip {
+  --chip-accent: #5b7cff; --chip-soft: #5b7cff1f;
+  border: 1px solid var(--ui-glass-stroke);
+  background: radial-gradient(circle at 18% 14%, var(--chip-soft), transparent 56%), var(--ui-glass);
+  -webkit-backdrop-filter: blur(var(--ui-glass-blur)) saturate(1.3); backdrop-filter: blur(var(--ui-glass-blur)) saturate(1.3);
+  color: var(--color-ink-strong); border-radius: 14px; padding: 12px 8px 10px;
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  transition: transform .2s, border-color .2s, box-shadow .2s, background .2s;
+  box-shadow: var(--ui-glass-shadow), inset 0 1px #ffffff55;
+}
+:root[data-theme='dark'] .quick-category-chip {
+  background: radial-gradient(circle at 18% 14%, var(--chip-soft), transparent 56%), var(--ui-glass);
+  color: #e6edf6;
+}
+.quick-category-chip[data-tone='ai'] { --chip-accent: #e0702f; --chip-soft: #e0702f20; }
+.quick-category-chip[data-tone='tools'] { --chip-accent: #2e8fb8; --chip-soft: #2e8fb820; }
+.quick-category-chip[data-tone='business'] { --chip-accent: #8a63d2; --chip-soft: #8a63d220; }
+.quick-category-chip[data-tone='all'] { --chip-accent: #5b7cff; --chip-soft: #5b7cff20; }
+.quick-category-chip:hover { transform: translateY(-2px); box-shadow: 0 12px 24px #121a2214; }
+.quick-category-chip.active { border-color: color-mix(in srgb, var(--chip-accent) 62%, transparent); transform: translateY(-2px); }
+.quick-category-icon { font-size: 20px; line-height: 1.2; }
+.quick-category-chip span:last-child { font-size: .82rem; font-weight: 650; }
+
+/* ---------- Banner carousel ---------- */
+.section { margin-top: 30px; }
+.banner-wrap { position: relative; overflow: hidden; border-radius: 22px; border: 1px solid var(--color-card-border); box-shadow: var(--color-card-shadow); }
+.banner-track { display: flex; transition: transform .5s cubic-bezier(.22,1,.36,1); }
+.banner-slide {
+  flex: 0 0 100%; min-height: 176px; padding: 28px 34px; display: flex; flex-direction: column; justify-content: center;
+  position: relative; overflow: hidden;
+}
+.banner-slide[data-tone='warm'] { background: var(--banner-warm-bg); }
+.banner-slide[data-tone='ocean'] { background: var(--banner-ocean-bg); }
+.banner-slide[data-tone='mist'] { background: var(--banner-mist-bg); }
+.banner-slide::after {
+  content: ""; position: absolute; right: -40px; top: -60px; width: 260px; height: 260px; border-radius: 50%;
+  background: radial-gradient(circle, #ffffff66, transparent 70%);
+}
+:root[data-theme='dark'] .banner-slide::after { background: radial-gradient(circle, #ffffff14, transparent 70%); }
+.banner-eyebrow {
+  align-self: flex-start; padding: 4px 11px; border-radius: 999px; background: var(--banner-chip-bg);
+  border: 1px solid #ffffff55; font-size: .72rem; font-weight: 650; color: var(--color-ink-mid); margin-bottom: 10px;
+}
+.banner-slide h2 { margin: 0 0 6px; font-size: clamp(1.15rem, 2.4vw, 1.55rem); font-weight: 750; letter-spacing: -.01em; }
+.banner-slide p { margin: 0 0 14px; font-size: .85rem; color: var(--color-ink-mid); max-width: 620px; line-height: 1.6; }
+.banner-action {
+  align-self: flex-start; border: 0; border-radius: 10px; padding: 8px 16px; font-size: .8rem; font-weight: 650;
+  background: var(--color-ink-strong); color: var(--color-paper-strong);
+}
+.banner-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 34px; height: 34px; border-radius: 50%;
+  border: 1px solid var(--color-card-border); background: var(--color-surface-strong); color: var(--color-ink-strong);
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 16px #121a221a;
+}
+.banner-arrow.prev { left: 12px; }
+.banner-arrow.next { right: 12px; }
+.banner-dots { position: absolute; bottom: 12px; right: 18px; z-index: 2; display: flex; gap: 6px; }
+.banner-dot { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 999px; background: #121a2240; transition: width .25s, background .25s; }
+:root[data-theme='dark'] .banner-dot { background: #ffffff55; }
+.banner-dot.active { width: 20px; background: #4b76dd; }
+
+/* ---------- Filter bar ---------- */
+.feed-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.feed-title { display: flex; align-items: baseline; gap: 10px; }
+.feed-title h2 { margin: 0; font-size: 1.16rem; font-weight: 760; }
+.feed-title small { font-size: .78rem; color: var(--color-ink-soft); }
+.feed-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.filter-select, .filter-btn {
+  min-height: 36px; border-radius: 10px; border: 1px solid var(--color-control-border);
+  background: var(--color-control-bg); padding: 0 12px; font-size: .8rem; color: var(--color-ink-mid);
+}
+.filter-btn.active { border-color: #5f90ff77; color: var(--color-accent-strong); background: #5f90ff14; font-weight: 650; }
+.search-status { display: none; align-items: center; gap: 8px; margin-bottom: 14px; padding: 10px 14px; border-radius: 12px; background: var(--ui-glass); border: 1px solid var(--ui-glass-stroke); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); font-size: .82rem; color: var(--color-ink-mid); }
+.search-status.show { display: flex; }
+.search-status button { margin-left: auto; border: 0; background: none; color: var(--color-accent-strong); font-weight: 650; font-size: .8rem; }
+
+/* ---------- Resource cards (flat, title only) ---------- */
+.resource-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.resource-card {
+  display: flex; align-items: center; min-width: 0; cursor: pointer;
+  border-radius: 12px; padding: 14px 16px; min-height: 54px;
+  border: 1px solid var(--ui-glass-stroke); background: var(--ui-glass);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3);
+  box-shadow: var(--ui-glass-shadow), inset 0 1px #ffffff40;
+  transition: border-color .18s, background .18s, transform .18s;
+}
+.resource-card:hover { border-color: #5f90ff66; background: var(--ui-glass-strong); transform: translateY(-1px); }
+.card-title {
+  margin: 0; font-size: .92rem; font-weight: 600; line-height: 1.5; word-break: break-word;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.card-title mark { background: #ffd97d80; color: inherit; border-radius: 3px; padding: 0 1px; }
+.empty-state { grid-column: 1 / -1; text-align: center; padding: 56px 20px; border-radius: 18px; border: 1px solid var(--ui-glass-stroke); background: var(--ui-glass); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: var(--ui-glass-shadow); color: var(--color-ink-soft); }
+.empty-state strong { display: block; color: var(--color-ink-strong); font-size: 1rem; margin-bottom: 6px; }
+.pagination { display: flex; justify-content: center; align-items: center; gap: 8px; margin: 26px 0 10px; flex-wrap: wrap; }
+.page-btn { min-width: 36px; height: 36px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--color-control-border); background: var(--color-control-bg); font-size: .82rem; color: var(--color-ink-mid); }
+.page-btn.active { background: var(--search-btn); color: #fff; border-color: transparent; font-weight: 700; }
+.page-btn:disabled { opacity: .45; cursor: not-allowed; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  margin: 42px 0 24px; padding: 20px 18px; border-radius: 16px;
+  border: 1px solid var(--ui-glass-stroke); background: var(--ui-glass);
+  -webkit-backdrop-filter: blur(12px) saturate(1.3); backdrop-filter: blur(12px) saturate(1.3);
+  box-shadow: var(--ui-glass-shadow); text-align: center; color: var(--color-ink-soft); font-size: .78rem; line-height: 1.8;
+}
+.site-footer strong { color: var(--color-ink-mid); }
+
+/* ---------- Detail modal (theme-adaptive frosted glass) ---------- */
+.modal-mask {
+  position: fixed; inset: 0; z-index: 100; display: none; align-items: center; justify-content: center;
+  padding: 20px; background: var(--glass-mask);
+  -webkit-backdrop-filter: blur(14px) saturate(1.25); backdrop-filter: blur(14px) saturate(1.25);
+}
+.modal-mask.show { display: flex; }
+.modal {
+  position: relative; width: min(100%, 460px); max-height: min(86vh, 760px); overflow: auto; border-radius: 24px;
+  padding: 22px 20px 20px; color: var(--glass-ink); background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .22), inset 0 1px rgba(255, 255, 255, .28);
+  -webkit-backdrop-filter: blur(28px) saturate(1.5); backdrop-filter: blur(28px) saturate(1.5);
+  animation: modal-in .22s ease-out;
+}
+@keyframes modal-in { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
+.modal-close {
+  position: absolute; right: 14px; top: 14px; width: 32px; height: 32px; border-radius: 50%;
+  border: 1px solid var(--glass-line); background: var(--glass-btn); color: var(--glass-ink); font-size: 18px; line-height: 1;
+}
+.modal-hint { text-align: center; font-size: .76rem; color: var(--glass-muted); margin: 2px 0 16px; }
+.modal-head-title { margin: 0 0 14px; font-size: 1.02rem; font-weight: 700; line-height: 1.5; padding-right: 28px; }
+.glass-link-card {
+  padding: 14px; border-radius: 16px; margin-bottom: 12px;
+  background: var(--glass-card); border: 1px solid var(--glass-line);
+}
+.glass-link-card:last-child { margin-bottom: 0; }
+.glass-link-label { font-size: .76rem; color: var(--glass-muted); margin-bottom: 6px; }
+.glass-link-url {
+  font-size: .82rem; line-height: 1.55; color: var(--glass-ink); word-break: break-all; user-select: all;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; margin-bottom: 10px;
+}
+.glass-code {
+  display: inline-block; margin-bottom: 14px; padding: 4px 10px; border-radius: 8px;
+  border: 1px solid var(--glass-line); background: var(--glass-btn); color: var(--glass-ink);
+  font-size: .74rem; font-weight: 650; letter-spacing: .04em;
+}
+.glass-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.glass-btn {
+  min-height: 44px; line-height: 44px; text-align: center; border-radius: 12px;
+  border: 1px solid var(--glass-line); background: var(--glass-btn); color: var(--glass-ink);
+  font-size: .86rem; font-weight: 650;
+}
+.glass-btn.primary { background: var(--glass-btn-strong); color: #121a22; border-color: transparent; }
+.no-link { font-size: .86rem; color: var(--glass-muted); text-align: center; padding: 12px 0; }
+.copy-toast {
+  position: fixed; left: 50%; bottom: 90px; transform: translate(-50%, 14px); z-index: 200;
+  padding: 10px 18px; border-radius: 999px; background: #121a22; color: #fff; font-size: .84rem;
+  opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s;
+}
+.copy-toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+@media (max-width: 960px) {
+  .header-nav { display: none; }
+  .resource-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .container { width: min(100% - 28px, var(--layout-width)); }
+  .header-inner { min-height: 58px; gap: 10px; }
+  .brand-slogan { display: none; }
+  .brand-mark { width: 36px; height: 36px; border-radius: 10px; font-size: 18px; }
+  .header-search { display: none; }
+  .hero { padding: 34px 0 22px; }
+  .hero h1 { font-size: 1.75rem; margin-top: 16px; }
+  .hero-sub { margin-bottom: 22px; font-size: .86rem; }
+  .search-form-shell { min-height: 56px; padding: 6px 6px 6px 14px; gap: 8px; border-radius: 16px; }
+  .centered-search input { font-size: .95rem; }
+  .search-submit { min-height: 44px; padding: 0 16px; font-size: .85rem; }
+  .quick-switch-scroll { gap: 7px; }
+  .quick-category-chip { padding: 9px 4px 8px; border-radius: 12px; }
+  .quick-category-icon { font-size: 19px; }
+  .quick-category-chip span:last-child { font-size: .74rem; }
+  .banner-slide { min-height: 156px; padding: 20px 22px; }
+  .banner-arrow { display: none; }
+  .resource-grid { grid-template-columns: 1fr; gap: 8px; }
+  .feed-head { align-items: flex-start; }
+  .site-footer { padding-bottom: 32px; }
+  .update-toast { top: 66px; }
+  .modal-mask { padding: 12px; }
+  .modal { width: 100%; border-radius: 20px; max-height: 88vh; }
+}
+
+/* ---------- Mobile / WeChat WebView performance ---------- */
+@media (max-width: 640px) {
+  .site-header, .search-form-shell, .quick-category-chip, .resource-card, .home-btn, .site-footer, .hero-pill, .search-status, .empty-state {
+    -webkit-backdrop-filter: blur(8px) saturate(1.2); backdrop-filter: blur(8px) saturate(1.2);
+  }
+  .modal-mask { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .modal { -webkit-backdrop-filter: blur(10px) saturate(1.3); backdrop-filter: blur(10px) saturate(1.3); }
+  .resource-card:hover { transform: none; }
+}
+html.is-wechat .site-header, html.is-wechat .search-form-shell, html.is-wechat .quick-category-chip,
+html.is-wechat .resource-card, html.is-wechat .home-btn, html.is-wechat .site-footer,
+html.is-wechat .hero-pill, html.is-wechat .search-status, html.is-wechat .empty-state {
+  -webkit-backdrop-filter: blur(6px) saturate(1.15); backdrop-filter: blur(6px) saturate(1.15);
+}
+html.is-wechat .modal-mask { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+html.is-wechat .modal { -webkit-backdrop-filter: blur(10px) saturate(1.3); backdrop-filter: blur(10px) saturate(1.3); }
+html.is-wechat .resource-card:hover { transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+</style>
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body data-page-node-id="ga3eCwR1fGMxQeHMNyXjdK">
+  <header class="site-header" data-page-node-id="b79SfOngNrIZMBau7bwCeh">
+    <div class="container header-inner" data-page-node-id="k7PNlMMB0EphIHxdIA9DSi">
+      <a class="brand-home-link" href="./" aria-label="回到首页" data-page-node-id="oTbRPoTrRcWBDYGhIqghkT">
+        <span class="brand-mark" data-page-node-id="IOkF8OZV6lqqzp9cQC51hA">🧰</span>
+        <span class="brand-block" data-page-node-id="k8hyZCVr0UBTrysGZDhypm">
+          <strong id="brand-name" data-page-node-id="uds2hgoGs6Y0ZtBigZ6lMH">白哥工具箱</strong>
+          <small class="brand-slogan" id="brand-slogan" data-page-node-id="rLswldVLCAd9YfJz5CDNFj">工具软件 · 创业项目</small>
+        </span>
+      </a>
+      <div class="header-actions" data-page-node-id="nezADbgp3rGAqR0XPAK4Zt">
+        <nav class="header-nav" id="header-nav" aria-label="主导航" data-page-node-id="8BuEOq4gb7Tu8nPEGPYmyh">
+          <button type="button" class="nav-link" data-category="tools" data-page-node-id="tgAFwRh7N3UEwfUcLocA8v">工具软件</button>
+          <button type="button" class="nav-link" data-category="business" data-page-node-id="BrLDul213qBnzoxTLu1Hj2">创业项目</button>
+        </nav>
+        <button type="button" class="header-search" id="header-search-btn" title="跳到搜索框" data-page-node-id="weksFL6C0LhqicMZEsBboG">
+          <span data-page-node-id="v3IOuKIOo8FfI0TUuRebSL">🔍 搜索资源</span><kbd data-page-node-id="o8iz8vSkIOQvMr7pCDqQ1l">/</kbd>
+        </button>
+        <button type="button" class="icon-btn home-btn" id="home-btn" title="回到首页" aria-label="回到首页" data-page-node-id="2T4EaWn88AjEagYnFQueD4"><span class="home-ico" aria-hidden="true">⌂</span><span class="home-label">首页</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="update-toast" id="update-toast" role="status" data-page-node-id="X1XQNOhzIy5pSeD79HYqKw">
+    <span class="update-dot" data-page-node-id="DAzurKU7VuqyhrgglGkmp3"></span>
+    <span id="update-toast-text" data-page-node-id="cW1jdnUQv5LpF5G9BWeed5">内容已更新，点击立即查看</span>
+    <button type="button" class="update-btn" id="update-refresh" data-page-node-id="ASHdpvEw9GHJvnqvE4qQCY">立即查看</button>
+    <button type="button" class="update-close" id="update-close" aria-label="关闭" data-page-node-id="wmJB8tIRsm5q8XORVCbWbQ">×</button>
+  </div>
+
+  <main data-page-node-id="D2IQlvPIcyu15EfDyMSuQq">
+    <section class="hero container" aria-label="搜索资源" data-page-node-id="ZzWvjkXvYuVJHGhJvAg3P6">
+      <div class="hero-pill" data-page-node-id="iqmXr5Xk1SByvnUsCMVYYi"><span class="live" data-page-node-id="YKf31AT6yoNkWp8BzNOAUl"></span><span id="hero-updated" data-page-node-id="caVvFyGPrC63sQy4xLPmv2">实时同步 · 刚刚</span></div>
+      <h1 data-page-node-id="RG4MvScQERbznZfkVpggFy">好用的资源，一搜就有</h1>
+      <p class="hero-sub" data-page-node-id="lvrpQIyiuFvAfNmRLcvEDk">视频标题有期号，可按期号快速搜索资源，</p>
+
+      <div class="centered-search" data-page-node-id="lzwBXE905pj3kZsijWJJGO">
+        <form class="search-form-shell" id="search-form" role="search" autocomplete="off" data-page-node-id="Pd2O6vJrVyDCUWaKkSGZCP">
+          <span class="search-field-icon" aria-hidden="true" data-page-node-id="gYoRBRc8v5D28SJwDea6JC">🔍</span>
+          <input id="search-input" type="search" name="q" placeholder="可搜索视频7号，快速查找....." aria-label="搜索资源" data-page-node-id="wlvaRcrqr6XWI6H3kxzogJ" />
+          <button type="button" class="search-clear" id="search-clear" aria-label="清空搜索" data-page-node-id="y1R3k2yXtEoVY9DF0zE3Dk">×</button>
+          <button type="submit" class="search-submit" data-page-node-id="AAOPdeDZzvYn7XO0yZwJ3I">搜索</button>
+        </form>
+      </div>
+
+      <div class="quick-switch" data-page-node-id="twOr5nBA69ylVlUTWN6RtT"><div class="quick-switch-scroll" id="quick-categories" data-page-node-id="3cRTIFOAwPhqX2OUJ3IAVJ"></div></div>
+    </section>
+
+    <section class="section container" aria-label="推荐横幅" data-page-node-id="ZDjzl98MBE3cXt0VlgP7SQ">
+      <div class="banner-wrap" id="banner-wrap" data-page-node-id="lhb5eppDE6EEWjNRcvMUz7">
+        <div class="banner-track" id="banner-track" data-page-node-id="eYS3HDXA5zgfXzxaUKabDU"></div>
+        <button type="button" class="banner-arrow prev" id="banner-prev" aria-label="上一张" data-page-node-id="wgMGLKtY5TEgo8IYYiN3yi">‹</button>
+        <button type="button" class="banner-arrow next" id="banner-next" aria-label="下一张" data-page-node-id="F6rCvwy2NZ9X1WhegBRBkk">›</button>
+        <div class="banner-dots" id="banner-dots" data-page-node-id="jl5Ez0Una57vBUtpqy5e60"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="feed-section" aria-label="资源列表" data-page-node-id="56gIxMXcWCGv20nq2mwrYa">
+      <div class="feed-head" data-page-node-id="Xqi9Ac7gId8LDCgXSCuIKY">
+        <div class="feed-title" data-page-node-id="vYvHGyevAu07XFqFT9TPID"><h2 id="feed-title" data-page-node-id="M2DkA7h6bFvvwL7lGBZhJu">全部资源</h2></div>
+      </div>
+      <div class="search-status" id="search-status" data-page-node-id="bB9UQW3QrfJbFE3F8F1nMe">
+        <span id="search-status-text" data-page-node-id="Iuv7yUjZPVhLXwGaC4GLmL"></span>
+        <button type="button" id="clear-search" data-page-node-id="gtec0iVBeBQA8cUTvIU4FE">清除搜索</button>
+      </div>
+      <div class="resource-grid" id="resource-grid" data-page-node-id="1NopuO5brJzDw1CcrGaRh8"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-page-node-id="odEgCcvD10lmsc2jpEUZRC">
+    <div class="container" data-page-node-id="VoCFEBoFG9v3OFpqYi8Jri">
+      <div data-page-node-id="EveaeE9zal9qSZTgpaTCi3"><strong id="footer-name" data-page-node-id="A0GWLvYSmJuip9zxCCajsc">白哥工具箱</strong> · 纯静态极速访问，持续同步更新</div>
+      <div data-page-node-id="j2bIMC0fPDlHfE0hbL6Dmt">先转存，随时失效 · 找不到可联系 V：BJB113388</div>
+    </div>
+  </footer>
+
+  <div class="modal-mask" id="modal-mask" role="dialog" aria-modal="true" data-page-node-id="ANomALaE35sFmf89H3bHsc">
+    <div class="modal" data-page-node-id="uoM2fO3B2Hl1nInRaFFKvO">
+      <div class="modal-body" id="modal-body" data-page-node-id="xbHMWbRderBY7VYkCvdgSF"></div>
+    </div>
+  </div>
+
+  <script id="boot-data" type="application/json">{"site":{"name":"白哥工具箱","slogan":"工具软件 · 创业项目","description":"白哥工具箱，工具软件与创业项目资源整理。","updatedAt":"2026-12-25 17:31","version":"2026.12.25.12"},"categories":[{"id":"tools","label":"工具软件","description":"按原期号收录的工具资源","emoji":"🎮","tone":"tools"},{"id":"business","label":"创业项目","description":"敬请期待","emoji":"💸","tone":"business"}],"platforms":[{"id":"all","label":"全部设备"}],"banners":[],"resources":[{"id":"feige-150期","order":0,"issue":"【150期】","title":"液态玻璃效果","summary":"液态玻璃效果点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","150期"],"icon":"📦","link":"https://pan.xunlei.com/s/VP8JVCb9r_Bit6Jq4_i0BzdEA1?pwd=m764#","code":"m764","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VP8JVCb9r_Bit6Jq4_i0BzdEA1?pwd=m764#","code":"m764"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-149期","order":1,"issue":"【149期】","title":"边解压边释放空间","summary":"边解压边释放空间点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","149期"],"icon":"📦","link":"https://pan.quark.cn/s/a081d3107172","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/a081d3107172","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-148期","order":2,"issue":"【148期】","title":"uu远程平替","summary":"uu远程平替点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","148期"],"icon":"📦","link":"https://pan.quark.cn/s/32e9094b13c7","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/32e9094b13c7","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-147期","order":3,"issue":"【147期】","title":"任何游戏与窗口实现多帧生成","summary":"任何游戏与窗口实现多帧生成点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","147期"],"icon":"🎮","link":"https://pan.quark.cn/s/b32048952731","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/b32048952731","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-146期","order":4,"issue":"【146期】","title":"汽水音乐刷广告","summary":"汽水音乐刷广告点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","146期"],"icon":"🎵","link":"https://pan.quark.cn/s/98a2de417510","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/98a2de417510","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-145期","order":5,"issue":"【145期】","title":"开源投屏工具","summary":"开源投屏工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","145期"],"icon":"🎬","link":"https://pan.quark.cn/s/70ddc3a02332","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/70ddc3a02332","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-144期","order":6,"issue":"【144期】","title":"PS5游戏移植电脑","summary":"PS5游戏移植电脑点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","144期"],"icon":"🎮","link":"https://pan.quark.cn/s/c6c057fcf4b1","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/c6c057fcf4b1","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-143期","order":7,"issue":"【143期】","title":"剪映平替","summary":"剪映平替点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","143期"],"icon":"🎬","link":"https://pan.quark.cn/s/7c5cf1e077ee","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/7c5cf1e077ee","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-142期","order":8,"issue":"【142期】","title":"视频转公众号工具","summary":"视频转公众号工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","142期"],"icon":"🎬","link":"https://pan.quark.cn/s/5131c50251d9","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/5131c50251d9","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-142期-2","order":9,"issue":"【142期】","title":"无需会员下载网盘软件","summary":"无需会员下载网盘软件备用下载  点我下载","category":"tools","type":"夸克网盘 / 迅雷网盘","tags":["夸克网盘","迅雷网盘","142期"],"icon":"📦","link":"https://pan.quark.cn/s/b3b757532f8e","code":"","links":[{"label":"备用下载","url":"https://pan.quark.cn/s/b3b757532f8e","code":""},{"label":"点我下载","url":"https://pan.xunlei.com/s/VP4xVMyJm0hnqfcc98ITTrX9A1?pwd=d4eq#","code":"d4eq"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-141期","order":10,"issue":"【141期】","title":"安卓去广告","summary":"安卓去广告点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","141期"],"icon":"📦","link":"https://pan.quark.cn/s/71e316e31595","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/71e316e31595","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-140期","order":11,"issue":"【140期】","title":"演唱会模拟器","summary":"演唱会模拟器点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","140期"],"icon":"🎬","link":"https://pan.quark.cn/s/a5be869cd22b","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/a5be869cd22b","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-139期","order":12,"issue":"【139期】","title":"手机变掌机","summary":"手机变掌机点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","139期"],"icon":"📦","link":"https://pan.quark.cn/s/1aaae32b72ba","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/1aaae32b72ba","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-138期","order":13,"issue":"【138期】","title":"家里老电视变Iphone TV","summary":"家里老电视变Iphone TV点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","138期"],"icon":"📦","link":"https://pan.quark.cn/s/700da649c08e","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/700da649c08e","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-137期","order":14,"issue":"【137期】","title":"轻小说阅读器","summary":"轻小说阅读器点我下载 备用下载","category":"tools","type":"夸克网盘 / 迅雷网盘","tags":["夸克网盘","迅雷网盘","137期"],"icon":"📦","link":"https://pan.quark.cn/s/1cd4f1713bf2","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/1cd4f1713bf2","code":""},{"label":"备用下载","url":"https://pan.xunlei.com/s/VP4IUrij6qlSaWoQlO-0TGumA1?pwd=2atz#","code":"2atz"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-136期","order":15,"issue":"【136期】","title":"Filee格式转换","summary":"Filee格式转换点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","136期"],"icon":"📦","link":"https://pan.quark.cn/s/baf59fc73a73","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/baf59fc73a73","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-135期","order":16,"issue":"【135期】","title":"酷狗音乐概念版","summary":"酷狗音乐概念版点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","135期"],"icon":"🎵","link":"https://pan.quark.cn/s/e48591750da1","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/e48591750da1","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-134期","order":17,"issue":"【134期】","title":"音乐播放器","summary":"音乐播放器点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","134期"],"icon":"🎵","link":"https://pan.quark.cn/s/a661be4d12a5","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/a661be4d12a5","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-133期","order":18,"issue":"【133期】","title":"红果电脑TV双版本","summary":"红果电脑TV双版本点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","133期"],"icon":"📦","link":"https://pan.quark.cn/s/5ba689e65dcc","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/5ba689e65dcc","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-132期","order":19,"issue":"【132期】","title":"ps平替","summary":"ps平替点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","132期"],"icon":"📦","link":"https://pan.quark.cn/s/de1fc879c977","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/de1fc879c977","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-131期","order":20,"issue":"【131期】","title":"z次方输入法","summary":"z次方输入法点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","131期"],"icon":"📦","link":"https://pan.quark.cn/s/f363405c8a35","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/f363405c8a35","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-130期","order":21,"issue":"【130期】","title":"湛蓝色房间，自律神器","summary":"湛蓝色房间，自律神器点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","130期"],"icon":"📦","link":"https://pan.quark.cn/s/efa615fafc87","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/efa615fafc87","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-129期","order":22,"issue":"【129期】","title":"Diplay-Carplay","summary":"Diplay-Carplay点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","129期"],"icon":"📦","link":"https://pan.quark.cn/s/5ceea2356428","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/5ceea2356428","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-128期","order":23,"issue":"【128期】","title":"追番神器","summary":"追番神器点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","128期"],"icon":"📦","link":"https://pan.quark.cn/s/fb39897698ef","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/fb39897698ef","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-127期","order":24,"issue":"【127期】","title":"学英语输入法","summary":"学英语输入法点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","127期"],"icon":"📦","link":"https://pan.quark.cn/s/21f1eb265d5c","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/21f1eb265d5c","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-126期","order":25,"issue":"【126期】","title":"游戏盒子","summary":"游戏盒子点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","126期"],"icon":"🎮","link":"https://pan.quark.cn/s/efed20b1cdea","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/efed20b1cdea","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-125期","order":26,"issue":"【125期】","title":"六倍帧生成","summary":"六倍帧生成点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","125期"],"icon":"🎮","link":"https://pan.quark.cn/s/23d3bfd61059","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/23d3bfd61059","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-124期","order":27,"issue":"【124期】","title":"DLSS5多帧生成解锁","summary":"DLSS5多帧生成解锁点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","124期"],"icon":"🎮","link":"https://pan.quark.cn/s/3ef5551b3c86","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/3ef5551b3c86","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-123期","order":28,"issue":"【123期】","title":"灵动岛便携工具","summary":"灵动岛便携工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","123期"],"icon":"📦","link":"https://pan.quark.cn/s/75701185f99c","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/75701185f99c","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-122期","order":29,"issue":"【122期】","title":"桌面整理工具","summary":"桌面整理工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","122期"],"icon":"📦","link":"https://pan.quark.cn/s/49f978111015","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/49f978111015","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-121期","order":30,"issue":"【121期】","title":"Dlss 5画质增强助手","summary":"Dlss 5画质增强助手点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","121期"],"icon":"🎮","link":"https://pan.quark.cn/s/cb547f61b214","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/cb547f61b214","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-120期","order":31,"issue":"【120期】","title":"桌面美化工具","summary":"桌面美化工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","120期"],"icon":"📦","link":"https://pan.quark.cn/s/c96adef51ad9","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/c96adef51ad9","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-119期","order":32,"issue":"【119期】","title":"图吧工具箱重构版","summary":"图吧工具箱重构版点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","119期"],"icon":"📦","link":"https://pan.quark.cn/s/0cf28952d7df","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/0cf28952d7df","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-118期","order":33,"issue":"【118期】","title":"k歌工具","summary":"k歌工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","118期"],"icon":"🎵","link":"https://pan.quark.cn/s/92141658be44","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/92141658be44","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-117期","order":34,"issue":"【117期】","title":"三款下载工具","summary":"三款下载工具蘑菇下载  ode下载 基地下载","category":"tools","type":"夸克网盘 / 迅雷网盘","tags":["夸克网盘","迅雷网盘","117期"],"icon":"📦","link":"https://pan.quark.cn/s/97b00f3efe91","code":"","links":[{"label":"蘑菇下载","url":"https://pan.quark.cn/s/97b00f3efe91","code":""},{"label":"ode下载","url":"https://pan.xunlei.com/s/VOwk9jd-Y6fiuov72VlDts4cA1?pwd=s2w8#","code":"s2w8"},{"label":"基地下载","url":"https://pan.quark.cn/s/d8ad8e6c9cbe","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-116期","order":35,"issue":"【116期】","title":"游戏辅助工具箱","summary":"游戏辅助工具箱点我下载   备用下载","category":"tools","type":"夸克网盘 / 迅雷网盘","tags":["夸克网盘","迅雷网盘","116期"],"icon":"🎮","link":"https://pan.quark.cn/s/70b844f9b5d7","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/70b844f9b5d7","code":""},{"label":"备用下载","url":"https://pan.xunlei.com/s/VP0WEop_Hd-vrG-jiHA2gGvtA1?pwd=e6uu#","code":"e6uu"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-115期","order":36,"issue":"【115期】","title":"英语学习播放器","summary":"英语学习播放器点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","115期"],"icon":"📦","link":"https://pan.quark.cn/s/229004e7b48c","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/229004e7b48c","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-114期","order":37,"issue":"【114期】","title":"内容分发工具","summary":"内容分发工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","114期"],"icon":"📦","link":"https://pan.quark.cn/s/e683493290dc","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/e683493290dc","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-113期","order":38,"issue":"【113期】","title":"续火花工具","summary":"续火花工具点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","113期"],"icon":"📦","link":"https://pan.xunlei.com/s/VP0CBqKjrP0qM0OusKZmCdsUA1?pwd=j7xf#","code":"j7xf","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VP0CBqKjrP0qM0OusKZmCdsUA1?pwd=j7xf#","code":"j7xf"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-112期","order":39,"issue":"【112期】","title":"QQ空间恢复工具","summary":"QQ空间恢复工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","112期"],"icon":"📦","link":"https://pan.quark.cn/s/9507fb76552b","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/9507fb76552b","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-111期","order":40,"issue":"【111期】","title":"多线程下载工具","summary":"多线程下载工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","111期"],"icon":"📦","link":"https://pan.quark.cn/s/836b0cbef770","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/836b0cbef770","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-110期","order":41,"issue":"【110期】","title":"维修人员工具箱","summary":"维修人员工具箱点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","110期"],"icon":"📦","link":"https://pan.quark.cn/s/caa62c52bf6f","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/caa62c52bf6f","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-109期","order":42,"issue":"【109期】","title":"Word排版工具","summary":"Word排版工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","109期"],"icon":"📄","link":"https://pan.quark.cn/s/2635f66b077e","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/2635f66b077e","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-108期","order":43,"issue":"【108期】","title":"开源版ZTools","summary":"开源版ZTools点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","108期"],"icon":"📦","link":"https://pan.quark.cn/s/6dea179b065f","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/6dea179b065f","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-107期","order":44,"issue":"【107期】","title":"Office安装部署","summary":"Office安装部署点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","107期"],"icon":"📦","link":"https://pan.quark.cn/s/c5485b7c5953","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/c5485b7c5953","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-106期","order":45,"issue":"【106期】","title":"无损音乐听歌下载","summary":"无损音乐听歌下载点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","106期"],"icon":"🎵","link":"https://pan.quark.cn/s/9c7f7d5fed70","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/9c7f7d5fed70","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-105期","order":46,"issue":"【105期】","title":"OCR文字识别工具","summary":"OCR文字识别工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","105期"],"icon":"📄","link":"https://pan.quark.cn/s/2aeb2d89f686","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/2aeb2d89f686","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-104期","order":47,"issue":"【104期】","title":"三角洲游戏优化","summary":"三角洲游戏优化点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","104期"],"icon":"🎮","link":"https://pan.quark.cn/s/c8c35ccb3174","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/c8c35ccb3174","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-103期","order":48,"issue":"【103期】","title":"Win系统优化工具Win系统优化工具","summary":"Win系统优化工具Win系统优化工具","category":"tools","type":"夸克网盘","tags":["夸克网盘","103期"],"icon":"🛠️","link":"https://pan.quark.cn/s/f5f6d064287f","code":"","links":[{"label":"Win系统优化工具","url":"https://pan.quark.cn/s/f5f6d064287f","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-102期","order":49,"issue":"【102期】","title":"toolknit工具箱","summary":"toolknit工具箱点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","102期"],"icon":"📦","link":"https://pan.quark.cn/s/88f92c24d205","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/88f92c24d205","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-101期","order":50,"issue":"【101期】","title":"各盘符深度清理","summary":"各盘符深度清理点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","101期"],"icon":"📦","link":"https://pan.quark.cn/s/11bd280b50f4","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/11bd280b50f4","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-100期","order":51,"issue":"【100期】","title":"机器码修复工具","summary":"机器码修复工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","100期"],"icon":"📦","link":"https://pan.quark.cn/s/7640a8551900","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/7640a8551900","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-99期","order":52,"issue":"【99期】","title":"鼠鼠格式转换工具","summary":"鼠鼠格式转换工具点我下载    备用下载","category":"tools","type":"夸克网盘 / 迅雷网盘","tags":["夸克网盘","迅雷网盘","99期"],"icon":"📦","link":"https://pan.quark.cn/s/acaa12f2e0d4","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/acaa12f2e0d4","code":""},{"label":"备用下载","url":"https://pan.xunlei.com/s/VOzqO4E74iROuxyWWcv8BbY4A1?pwd=8azd#","code":"8azd"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-98期","order":53,"issue":"【98期】","title":"C盘智能可视化清理","summary":"C盘智能可视化清理点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","98期"],"icon":"📦","link":"https://pan.quark.cn/s/9b4d5548e243","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/9b4d5548e243","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-97期","order":54,"issue":"【97期】","title":"异地组网聊天传文件","summary":"异地组网聊天传文件点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","97期"],"icon":"📦","link":"https://pan.quark.cn/s/4d0009bd1a26","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/4d0009bd1a26","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-96期","order":55,"issue":"【96期】","title":"游戏性能提升","summary":"游戏性能提升点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","96期"],"icon":"🎮","link":"https://pan.quark.cn/s/2d20a95a5f4c","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/2d20a95a5f4c","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-95期","order":56,"issue":"【95期】","title":"亲测推荐夯爆软件","summary":"亲测推荐夯爆软件大文件传输工具    游戏系统优化   geek卸载工具   全平台下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","95期"],"icon":"🎮","link":"https://pan.quark.cn/s/55e8afcaea6d","code":"","links":[{"label":"大文件传输工具","url":"https://pan.quark.cn/s/55e8afcaea6d","code":""},{"label":"游戏系统优化","url":"https://pan.quark.cn/s/32a1dfb041d6","code":""},{"label":"geek卸载工具","url":"https://pan.quark.cn/s/49498060a1d8","code":""},{"label":"全平台下载","url":"https://pan.quark.cn/s/8f688d81930f","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-94期","order":57,"issue":"【94期】","title":"系统管理工具系统管理工具","summary":"系统管理工具系统管理工具","category":"tools","type":"夸克网盘","tags":["夸克网盘","94期"],"icon":"🛠️","link":"https://pan.quark.cn/s/84a47dac43d1","code":"","links":[{"label":"系统管理工具","url":"https://pan.quark.cn/s/84a47dac43d1","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-93期","order":58,"issue":"【93期】","title":"新版风灵月影整合工具","summary":"新版风灵月影整合工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","93期"],"icon":"📦","link":"https://pan.quark.cn/s/937deed40fdc","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/937deed40fdc","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-92期","order":59,"issue":"【92期】","title":"pdf全能工具","summary":"pdf全能工具PDF全能工具","category":"tools","type":"夸克网盘","tags":["夸克网盘","92期"],"icon":"📄","link":"https://pan.quark.cn/s/3e51e6ec8ad3","code":"","links":[{"label":"PDF全能工具","url":"https://pan.quark.cn/s/3e51e6ec8ad3","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-91期","order":60,"issue":"【91期】","title":"geek卸载工具geek卸载工具","summary":"geek卸载工具geek卸载工具","category":"tools","type":"夸克网盘","tags":["夸克网盘","91期"],"icon":"🔧","link":"https://pan.quark.cn/s/49498060a1d8","code":"","links":[{"label":"geek卸载工具","url":"https://pan.quark.cn/s/49498060a1d8","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-90期","order":61,"issue":"【90期】","title":"任务待办","summary":"任务待办每日任务清单","category":"tools","type":"夸克网盘","tags":["夸克网盘","90期"],"icon":"🔧","link":"https://pan.quark.cn/s/f18e79a7df42","code":"","links":[{"label":"每日任务清单","url":"https://pan.quark.cn/s/f18e79a7df42","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-89期","order":62,"issue":"【89期】","title":"亲测硬核软件","summary":"亲测硬核软件PDF全能工具   每日任务清单    geek卸载工具","category":"tools","type":"夸克网盘","tags":["夸克网盘","89期"],"icon":"📄","link":"https://pan.quark.cn/s/3e51e6ec8ad3","code":"","links":[{"label":"PDF全能工具","url":"https://pan.quark.cn/s/3e51e6ec8ad3","code":""},{"label":"每日任务清单","url":"https://pan.quark.cn/s/f18e79a7df42","code":""},{"label":"geek卸载工具","url":"https://pan.quark.cn/s/49498060a1d8","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-88期","order":63,"issue":"【88期】","title":"Steam入库管理","summary":"Steam入库管理点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","88期"],"icon":"🎮","link":"https://pan.quark.cn/s/e78c5440e484","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/e78c5440e484","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-87期","order":64,"issue":"【87期】","title":"录屏软件","summary":"录屏软件点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","87期"],"icon":"🎬","link":"https://pan.quark.cn/s/88c9a87b9fb5","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/88c9a87b9fb5","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-86期","order":65,"issue":"【86期】","title":"本地部署大模型","summary":"本地部署大模型点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","86期"],"icon":"📦","link":"https://pan.quark.cn/s/32afca7c500d","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/32afca7c500d","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-85期","order":66,"issue":"【85期】","title":"应用网站快捷启动","summary":"应用网站快捷启动点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","85期"],"icon":"📦","link":"https://pan.quark.cn/s/ac8f89711fd6","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/ac8f89711fd6","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-84期","order":67,"issue":"【84期】","title":"手机投屏工具","summary":"手机投屏工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","84期"],"icon":"🎬","link":"https://pan.quark.cn/s/a43fee794fb7","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/a43fee794fb7","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-83期","order":68,"issue":"【83期】","title":"局域网文件互传工具","summary":"局域网文件互传工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","83期"],"icon":"📦","link":"https://pan.quark.cn/s/843e0cbabffe","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/843e0cbabffe","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-82期","order":69,"issue":"【82期】","title":"电脑必装软件","summary":"电脑必装软件图吧工具箱  idm  异地组网  风铃月影     流氓软件清理","category":"tools","type":"夸克网盘","tags":["夸克网盘","82期"],"icon":"📦","link":"https://pan.quark.cn/s/2e65cee52f80","code":"","links":[{"label":"图吧工具箱","url":"https://pan.quark.cn/s/2e65cee52f80","code":""},{"label":"idm","url":"https://pan.quark.cn/s/72a60733ed77","code":""},{"label":"异地组网","url":"https://pan.quark.cn/s/a3725e0758b5","code":""},{"label":"风铃月影","url":"https://pan.quark.cn/s/271b149ed913","code":""},{"label":"流氓软件清理","url":"https://pan.quark.cn/s/627fac138ef8","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-81期","order":70,"issue":"【81期】","title":"实时翻译","summary":"实时翻译点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","81期"],"icon":"📄","link":"https://pan.xunlei.com/s/VOyNidn5-0IUO_mnE62TnDPkA1?pwd=by9c#","code":"by9c","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOyNidn5-0IUO_mnE62TnDPkA1?pwd=by9c#","code":"by9c"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-80期","order":71,"issue":"【80期】","title":"电路仿真电路仿真","summary":"电路仿真电路仿真","category":"tools","type":"夸克网盘","tags":["夸克网盘","80期"],"icon":"🔧","link":"https://pan.quark.cn/s/5a8eca14ee44","code":"","links":[{"label":"电路仿真","url":"https://pan.quark.cn/s/5a8eca14ee44","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-79期","order":72,"issue":"【79期】","title":"刷题网站","summary":"刷题网站点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","79期"],"icon":"📦","link":"https://pan.quark.cn/s/5ceb61f6f550","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/5ceb61f6f550","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-78期","order":73,"issue":"【78期】","title":"IDM下载工具","summary":"IDM下载工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","78期"],"icon":"📦","link":"https://pan.quark.cn/s/72a60733ed77","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/72a60733ed77","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-77期","order":74,"issue":"【77期】","title":"电脑三款良心软件","summary":"电脑三款良心软件流氓软件清理     解压工具     DLL文件修复","category":"tools","type":"夸克网盘","tags":["夸克网盘","77期"],"icon":"📦","link":"https://pan.quark.cn/s/627fac138ef8","code":"","links":[{"label":"流氓软件清理","url":"https://pan.quark.cn/s/627fac138ef8","code":""},{"label":"解压工具","url":"https://pan.quark.cn/s/f1c50f90aa24","code":""},{"label":"DLL文件修复","url":"https://pan.quark.cn/s/f88b229fc6e4","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-76期","order":75,"issue":"【76期】","title":"DLL文件修复工具","summary":"DLL文件修复工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","76期"],"icon":"📦","link":"https://pan.quark.cn/s/f88b229fc6e4","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/f88b229fc6e4","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-75期","order":76,"issue":"【75期】","title":"7—zip解压工具","summary":"7—zip解压工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","75期"],"icon":"📦","link":"https://pan.quark.cn/s/f1c50f90aa24","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/f1c50f90aa24","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-74期","order":77,"issue":"【74期】","title":"电脑下载神器网盘磁力","summary":"电脑下载神器网盘磁力点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","74期"],"icon":"📦","link":"https://pan.quark.cn/s/b3edc62f1865","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/b3edc62f1865","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-73期","order":78,"issue":"【73期】","title":"Windows系统故障修复神器","summary":"Windows系统故障修复神器点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","73期"],"icon":"📦","link":"https://pan.quark.cn/s/53eaf355b8bc","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/53eaf355b8bc","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-72期","order":79,"issue":"【72期】","title":"视频去水印","summary":"视频去水印点我下载     备用下载","category":"tools","type":"夸克网盘 / 迅雷网盘","tags":["夸克网盘","迅雷网盘","72期"],"icon":"🎬","link":"https://pan.quark.cn/s/f7e8e8fbea19","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/f7e8e8fbea19","code":""},{"label":"备用下载","url":"https://pan.xunlei.com/s/VOxULySzKQoxQkd7n4jbTq3WA1?pwd=q8qu#","code":"q8qu"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-71期","order":80,"issue":"【71期】","title":"游戏汉化翻译","summary":"游戏汉化翻译点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","71期"],"icon":"🎮","link":"https://pan.quark.cn/s/7b05d8d9fd13","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/7b05d8d9fd13","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-70期","order":81,"issue":"【70期】","title":"弹窗广告追溯源头","summary":"弹窗广告追溯源头点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","70期"],"icon":"📦","link":"https://pan.quark.cn/s/e1bdf8416179","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/e1bdf8416179","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-69期","order":82,"issue":"【69期】","title":"Python打包exe","summary":"Python打包exe点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","69期"],"icon":"📦","link":"https://pan.quark.cn/s/dd3bc8b792db","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/dd3bc8b792db","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-68期","order":83,"issue":"【68期】","title":"坤哥（Tools）工具箱","summary":"坤哥（Tools）工具箱点我下载  备用下载","category":"tools","type":"迅雷网盘 / 夸克网盘","tags":["迅雷网盘","夸克网盘","68期"],"icon":"📦","link":"https://pan.xunlei.com/s/VOx9-Yt-_J7Q6cxfJy1JPrLNA1?pwd=cf72#","code":"cf72","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOx9-Yt-_J7Q6cxfJy1JPrLNA1?pwd=cf72#","code":"cf72"},{"label":"备用下载","url":"https://pan.quark.cn/s/1af66ba3d013","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-67期","order":84,"issue":"【67期】","title":"网络聚合工具","summary":"网络聚合工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","67期"],"icon":"📦","link":"https://pan.quark.cn/s/19edda1445b9","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/19edda1445b9","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-66期","order":85,"issue":"【66期】","title":"一套鼠标控制多台电脑","summary":"一套鼠标控制多台电脑点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","66期"],"icon":"📦","link":"https://pan.quark.cn/s/48e8db35748b","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/48e8db35748b","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-65期","order":86,"issue":"【65期】","title":"拖拽式自动化工具","summary":"拖拽式自动化工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","65期"],"icon":"📦","link":"https://pan.quark.cn/s/54bddb0be87f","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/54bddb0be87f","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-64期","order":87,"issue":"【64期】","title":"本地离线抠图","summary":"本地离线抠图点我下载  备用下载","category":"tools","type":"迅雷网盘 / 夸克网盘","tags":["迅雷网盘","夸克网盘","64期"],"icon":"📦","link":"https://pan.xunlei.com/s/VOwgJagKzArrVfONLQ8RSTYVA1?pwd=8dgi#","code":"8dgi","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOwgJagKzArrVfONLQ8RSTYVA1?pwd=8dgi#","code":"8dgi"},{"label":"备用下载","url":"https://pan.quark.cn/s/8f6406855519","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-63期","order":88,"issue":"【63期】","title":"试卷下载工具","summary":"试卷下载工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","63期"],"icon":"📦","link":"https://pan.quark.cn/s/7824a8f83e2c","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/7824a8f83e2c","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-62期","order":89,"issue":"【62期】","title":"驱动更新程序管理","summary":"驱动更新程序管理点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","62期"],"icon":"📦","link":"https://pan.quark.cn/s/d6788d80fb7f","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/d6788d80fb7f","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-61期","order":90,"issue":"【61期】","title":"3A游戏下载工具","summary":"3A游戏下载工具点我下载    备用下载","category":"tools","type":"夸克网盘 / 迅雷网盘","tags":["夸克网盘","迅雷网盘","61期"],"icon":"🎮","link":"https://pan.quark.cn/s/1064b47aeee8","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/1064b47aeee8","code":""},{"label":"备用下载","url":"https://pan.xunlei.com/s/VOwk9jd-Y6fiuov72VlDts4cA1?pwd=s2w8#","code":"s2w8"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-60期","order":91,"issue":"【60期】","title":"全格式转换工具","summary":"全格式转换工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","60期"],"icon":"📦","link":"https://pan.quark.cn/s/f12aa18c506f","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/f12aa18c506f","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-59期","order":92,"issue":"【59期】","title":"C盘智能清理","summary":"C盘智能清理点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","59期"],"icon":"📦","link":"https://pan.quark.cn/s/5633e044c4c1","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/5633e044c4c1","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-58期","order":93,"issue":"【58期】","title":"手机数据恢复工具","summary":"手机数据恢复工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","58期"],"icon":"📦","link":"https://pan.quark.cn/s/bdc31d5ddbec","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/bdc31d5ddbec","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-57期","order":94,"issue":"【57期】","title":"Mineradio音乐播放器","summary":"Mineradio音乐播放器点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","57期"],"icon":"🎵","link":"https://pan.quark.cn/s/afd152b4f7e7","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/afd152b4f7e7","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-56期","order":95,"issue":"【56期】","title":"lndex.TTX声音克隆软件","summary":"lndex.TTX声音克隆软件点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","56期"],"icon":"📦","link":"https://pan.quark.cn/s/9af07d1ef21d","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/9af07d1ef21d","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-55期","order":96,"issue":"【55期】","title":"网络叠加工具","summary":"网络叠加工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","55期"],"icon":"📦","link":"https://pan.quark.cn/s/d1f708a545d6","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/d1f708a545d6","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-54期","order":97,"issue":"【54期】","title":"大文件传输工具","summary":"大文件传输工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","54期"],"icon":"📦","link":"https://pan.quark.cn/s/55e8afcaea6d","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/55e8afcaea6d","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-53期","order":98,"issue":"【53期】","title":"一键解除文件占用锁定","summary":"一键解除文件占用锁定文件粉碎","category":"tools","type":"夸克网盘","tags":["夸克网盘","53期"],"icon":"🔧","link":"https://pan.quark.cn/s/8b77e5127f61","code":"","links":[{"label":"文件粉碎","url":"https://pan.quark.cn/s/8b77e5127f61","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-52期","order":99,"issue":"【52期】","title":"官方系统高速下载工具","summary":"官方系统高速下载工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","52期"],"icon":"📦","link":"https://pan.quark.cn/s/864b6007d1eb","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/864b6007d1eb","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-51期","order":100,"issue":"【51期】","title":"windows系统开荒工具箱","summary":"windows系统开荒工具箱点我下载    备用下载","category":"tools","type":"夸克网盘 / 迅雷网盘","tags":["夸克网盘","迅雷网盘","51期"],"icon":"📦","link":"https://pan.quark.cn/s/7a288f07d85a","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/7a288f07d85a","code":""},{"label":"备用下载","url":"https://pan.xunlei.com/s/VOviygvlqS9iOl1Ex7zhll-KA1?pwd=m3i7#","code":"m3i7"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-50期","order":101,"issue":"【50期】","title":"Windows和Office系统部署","summary":"Windows和Office系统部署点我下载      备用下载","category":"tools","type":"夸克网盘 / 迅雷网盘","tags":["夸克网盘","迅雷网盘","50期"],"icon":"📦","link":"https://pan.quark.cn/s/62c43df5fda9","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/62c43df5fda9","code":""},{"label":"备用下载","url":"https://pan.xunlei.com/s/VOvizQivhSbq8nQzTsmNaKKtA1?pwd=epr6#","code":"epr6"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-49期","order":102,"issue":"【49期】","title":"C盘安全清理工具","summary":"C盘安全清理工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","49期"],"icon":"📦","link":"https://pan.quark.cn/s/a7551af3b65c","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/a7551af3b65c","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-48期","order":103,"issue":"【48期】","title":"自动点击工具","summary":"自动点击工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","48期"],"icon":"📦","link":"https://pan.quark.cn/s/2356252986b1","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/2356252986b1","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-47期","order":104,"issue":"【47期】","title":"ACE降级网络环境异常重塑","summary":"ACE降级网络环境异常重塑点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","47期"],"icon":"📦","link":"https://pan.quark.cn/s/40e8a0e07a2a","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/40e8a0e07a2a","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-47期-2","order":105,"issue":"【47期】","title":"万能搜索工具","summary":"万能搜索工具点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","47期"],"icon":"📦","link":"https://pan.xunlei.com/s/VOv4ij_pCs_LEsJGpnNFCc2eA1?pwd=7bpc#","code":"7bpc","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOv4ij_pCs_LEsJGpnNFCc2eA1?pwd=7bpc#","code":"7bpc"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-46期","order":106,"issue":"【46期】","title":"图吧工具箱","summary":"图吧工具箱点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","46期"],"icon":"📦","link":"https://pan.quark.cn/s/2e65cee52f80","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/2e65cee52f80","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-45期","order":107,"issue":"【45期】","title":"驱动总裁纯净版","summary":"驱动总裁纯净版点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","45期"],"icon":"📦","link":"https://pan.quark.cn/s/2c0728fbc9fd","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/2c0728fbc9fd","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-44期","order":108,"issue":"【44期】","title":"驱动更新管理","summary":"驱动更新管理点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","44期"],"icon":"📦","link":"https://pan.quark.cn/s/285a276e89ed","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/285a276e89ed","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-43期","order":109,"issue":"【43期】","title":"word文档排版工具","summary":"word文档排版工具点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","43期"],"icon":"📄","link":"https://pan.xunlei.com/s/VOul23FpqdBRF3p13A109P8SA1?pwd=hckj#","code":"hckj","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOul23FpqdBRF3p13A109P8SA1?pwd=hckj#","code":"hckj"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-42期","order":110,"issue":"【42期】","title":"异地组网联机","summary":"异地组网联机点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","42期"],"icon":"📦","link":"https://pan.quark.cn/s/2a518abf660b","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/2a518abf660b","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-41期","order":111,"issue":"【41期】","title":"U盘修复工具","summary":"U盘修复工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","41期"],"icon":"📦","link":"https://pan.quark.cn/s/7144e7e2ba0e","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/7144e7e2ba0e","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-40期","order":112,"issue":"【40期】","title":"视频多语种自动翻译","summary":"视频多语种自动翻译点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","40期"],"icon":"🎬","link":"https://pan.quark.cn/s/488bcb2ef0ec","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/488bcb2ef0ec","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-39期","order":113,"issue":"【39期】","title":"游戏mod安装工具","summary":"游戏mod安装工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","39期"],"icon":"🎮","link":"https://pan.quark.cn/s/4f6b1731c034","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/4f6b1731c034","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-38期","order":114,"issue":"【38期】","title":"ai文档排版工具","summary":"ai文档排版工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","38期"],"icon":"📄","link":"https://pan.quark.cn/s/87b0caeb364d","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/87b0caeb364d","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-37期","order":115,"issue":"【37期】","title":"电脑全能工具箱","summary":"电脑全能工具箱点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","37期"],"icon":"📦","link":"https://pan.quark.cn/s/cb497ffd4ad2","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/cb497ffd4ad2","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-36期","order":116,"issue":"【36期】","title":"视频下载工具","summary":"视频下载工具点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","36期"],"icon":"🎬","link":"https://pan.xunlei.com/s/VOtid2enWM4sF3C4U55igPLqA1?pwd=3ipx#","code":"3ipx","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOtid2enWM4sF3C4U55igPLqA1?pwd=3ipx#","code":"3ipx"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-35期","order":117,"issue":"【35期】","title":"共享打印机修复工具","summary":"共享打印机修复工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","35期"],"icon":"📦","link":"https://pan.quark.cn/s/c67e821e0592","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/c67e821e0592","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-34期","order":118,"issue":"【34期】","title":"网盘解析工具","summary":"网盘解析工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","34期"],"icon":"📦","link":"https://pan.quark.cn/s/33d3c5b17b1a","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/33d3c5b17b1a","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-33期","order":119,"issue":"【33期】","title":"异地组网联机工具","summary":"异地组网联机工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","33期"],"icon":"📦","link":"https://pan.quark.cn/s/8fa69455d186","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/8fa69455d186","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-32期","order":120,"issue":"【32期】","title":"PDF处理工具","summary":"PDF处理工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","32期"],"icon":"📄","link":"https://pan.quark.cn/s/1b03b650513d","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/1b03b650513d","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-31期","order":121,"issue":"【31期】","title":"windows系统优化工具","summary":"windows系统优化工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","31期"],"icon":"📦","link":"https://pan.quark.cn/s/96acb88c7f8c","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/96acb88c7f8c","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-30期","order":122,"issue":"【30期】","title":"电脑录屏软件","summary":"电脑录屏软件点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","30期"],"icon":"🎬","link":"https://pan.quark.cn/s/61f40dbea879","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/61f40dbea879","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-29期","order":123,"issue":"【29期】","title":"PDF处理工具","summary":"PDF处理工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","29期"],"icon":"📄","link":"https://pan.quark.cn/s/4b2fc44f491a","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/4b2fc44f491a","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-28期","order":124,"issue":"【28期】","title":"电脑装机模拟器","summary":"电脑装机模拟器点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","28期"],"icon":"📦","link":"https://pan.xunlei.com/s/VOspr2AGU-erPy59fsoYNyOUA1?pwd=dg7s#","code":"dg7s","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOspr2AGU-erPy59fsoYNyOUA1?pwd=dg7s#","code":"dg7s"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-27期","order":125,"issue":"【27期】","title":"局域网投屏工具","summary":"局域网投屏工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","27期"],"icon":"🎬","link":"https://pan.quark.cn/s/9ec7a8088d5a","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/9ec7a8088d5a","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-26期","order":126,"issue":"【26期】","title":"离线工具箱","summary":"离线工具箱点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","26期"],"icon":"📦","link":"https://pan.quark.cn/s/36b8853c6502","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/36b8853c6502","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-25期","order":127,"issue":"【25期】","title":"动漫gh国","summary":"动漫gh国点我下载     备用下载","category":"tools","type":"迅雷网盘 / 夸克网盘","tags":["迅雷网盘","夸克网盘","25期"],"icon":"📦","link":"https://pan.xunlei.com/s/VOsWZokXve3yysy5O7W-vsQ2A1?pwd=m3r4#","code":"m3r4","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOsWZokXve3yysy5O7W-vsQ2A1?pwd=m3r4#","code":"m3r4"},{"label":"备用下载","url":"https://pan.quark.cn/s/60d46ff94fe4","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-24期","order":128,"issue":"【24期】","title":"动漫角色教学习","summary":"动漫角色教学习点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","24期"],"icon":"📦","link":"https://pan.xunlei.com/s/VOsQhYXueqXUppDvbSQi4c5nA1?pwd=87p6#","code":"87p6","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOsQhYXueqXUppDvbSQi4c5nA1?pwd=87p6#","code":"87p6"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-23期","order":129,"issue":"【23期】","title":"整理的各种游戏资源感兴趣可以看看","summary":"整理的各种游戏资源感兴趣可以看看点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","23期"],"icon":"🎮","link":"https://pan.xunlei.com/s/VOsMM6K32gC6aoRTL87SXH7LA1?pwd=pgye#","code":"pgye","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOsMM6K32gC6aoRTL87SXH7LA1?pwd=pgye#","code":"pgye"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-22期","order":130,"issue":"【22期】","title":"彻底粉碎电脑流氓软件","summary":"彻底粉碎电脑流氓软件点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","22期"],"icon":"📦","link":"https://pan.quark.cn/s/627fac138ef8","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/627fac138ef8","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-21期","order":131,"issue":"【21期】","title":"鼠标连点","summary":"鼠标连点点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","21期"],"icon":"📦","link":"https://pan.quark.cn/s/90e5d8848451","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/90e5d8848451","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-20期","order":132,"issue":"【20期】","title":"Windows X系统","summary":"Windows  X系统点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","20期"],"icon":"📦","link":"https://pan.quark.cn/s/8d5b3b95d11e","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/8d5b3b95d11e","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-19期","order":133,"issue":"【19期】","title":"重启还原工具","summary":"重启还原工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","19期"],"icon":"📦","link":"https://pan.quark.cn/s/d255d301aa95","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/d255d301aa95","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-18期","order":134,"issue":"【18期】","title":"异地组网","summary":"异地组网点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","18期"],"icon":"📦","link":"https://pan.quark.cn/s/a3725e0758b5","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/a3725e0758b5","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-17期","order":135,"issue":"【17期】","title":"网盘游戏加速工具","summary":"网盘游戏加速工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","17期"],"icon":"🎮","link":"https://pan.quark.cn/s/d87efe52b3c0","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/d87efe52b3c0","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-16期","order":136,"issue":"【16期】","title":"windows超级管理器","summary":"windows超级管理器点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","16期"],"icon":"📦","link":"https://pan.quark.cn/s/611eca9289b1","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/611eca9289b1","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-15期","order":137,"issue":"【15期】","title":"游戏下载工具蘑菇","summary":"游戏下载工具蘑菇点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","15期"],"icon":"🎮","link":"https://pan.quark.cn/s/97b00f3efe91","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/97b00f3efe91","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-14期","order":138,"issue":"【14期】","title":"游戏画质助手","summary":"游戏画质助手点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","14期"],"icon":"🎮","link":"https://pan.quark.cn/s/3d7a88b4d178","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/3d7a88b4d178","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-13期","order":139,"issue":"【13期】","title":"Chat gpt生图","summary":"Chat gpt生图点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","13期"],"icon":"📦","link":"https://pan.xunlei.com/s/VOrwl76C01il3lOQM-5K9QNdA1?pwd=cwxx#","code":"cwxx","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOrwl76C01il3lOQM-5K9QNdA1?pwd=cwxx#","code":"cwxx"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-12期","order":140,"issue":"【12期】","title":"风铃月影修改器","summary":"风铃月影修改器点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","12期"],"icon":"📦","link":"https://pan.quark.cn/s/271b149ed913","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/271b149ed913","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-11期","order":141,"issue":"【11期】","title":"游戏汉化工具","summary":"游戏汉化工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","11期"],"icon":"🎮","link":"https://pan.quark.cn/s/450629a133c5","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/450629a133c5","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-10期","order":142,"issue":"【10期】","title":"WPS永久激活","summary":"WPS永久激活点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","10期"],"icon":"📦","link":"https://pan.quark.cn/s/01132214a232","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/01132214a232","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-9期","order":143,"issue":"【9期】","title":"游戏优化工具","summary":"游戏优化工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","9期"],"icon":"🎮","link":"https://pan.quark.cn/s/32a1dfb041d6","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/32a1dfb041d6","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-8期","order":144,"issue":"【8期】","title":"电脑下载工具","summary":"电脑下载工具点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","8期"],"icon":"📦","link":"https://pan.quark.cn/s/15c26914bd0c","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/15c26914bd0c","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-7期","order":145,"issue":"【7期】","title":"闪电擦除","summary":"闪电擦除 点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","7期"],"icon":"📦","link":"https://pan.quark.cn/s/3d6a7b56d549","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/3d6a7b56d549","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-6期","order":146,"issue":"【6期】","title":"拼豆图纸生成器","summary":"拼豆图纸生成器点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","6期"],"icon":"📦","link":"https://pan.quark.cn/s/4bdc6072fde0","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/4bdc6072fde0","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-5期","order":147,"issue":"【5期】","title":"笔趣阁橙色版","summary":"笔趣阁橙色版点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","5期"],"icon":"📦","link":"https://pan.quark.cn/s/2feb907c7cf0","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/2feb907c7cf0","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-4期","order":148,"issue":"【4期】","title":"从0教自媒体工具","summary":"从0教自媒体工具点我下载","category":"tools","type":"飞书文档","tags":["飞书文档","4期"],"icon":"📦","link":"https://ycnbxu1yunmz.feishu.cn/wiki/DzuAwwlaMigNB8kYWiDcd4Fznxf?from=from_copylink","code":"","links":[{"label":"点我下载","url":"https://ycnbxu1yunmz.feishu.cn/wiki/DzuAwwlaMigNB8kYWiDcd4Fznxf?from=from_copylink","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-3期","order":149,"issue":"【3期】","title":"一键捕捉全网热点","summary":"一键捕捉全网热点点我下载","category":"tools","type":"飞书文档","tags":["飞书文档","3期"],"icon":"📦","link":"https://ycnbxu1yunmz.feishu.cn/wiki/DzuAwwlaMigNB8kYWiDcd4Fznxf?from=from_copylink","code":"","links":[{"label":"点我下载","url":"https://ycnbxu1yunmz.feishu.cn/wiki/DzuAwwlaMigNB8kYWiDcd4Fznxf?from=from_copylink","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-2期","order":150,"issue":"【2期】","title":"剪映破解版","summary":"剪映破解版点我下载","category":"tools","type":"迅雷网盘","tags":["迅雷网盘","2期"],"icon":"🎬","link":"https://pan.xunlei.com/s/VOrwg4L9QOdgNtIEAYco8t4-A1?pwd=sq6u","code":"sq6u","links":[{"label":"点我下载","url":"https://pan.xunlei.com/s/VOrwg4L9QOdgNtIEAYco8t4-A1?pwd=sq6u","code":"sq6u"}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-1期","order":151,"issue":"【1期】","title":"windows系统垃圾清理","summary":"windows系统垃圾清理点我下载","category":"tools","type":"夸克网盘","tags":["夸克网盘","1期"],"icon":"📦","link":"https://pan.quark.cn/s/3dfda04759a1","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/3dfda04759a1","code":""}],"price":"先转存，随时失效","updatedAt":"2026-12-25","platforms":["web","windows","macos","android","ios"],"pinned":false},{"id":"feige-ai-pack","order":-1,"issue":"AI工具","title":"全AI破甲工具包【免费的】","summary":"AI工具：全AI破甲工具包：点我下载【免费的】","category":"tools","type":"夸克网盘","tags":["夸克网盘","AI工具","免费"],"icon":"✨","link":"https://pan.quark.cn/s/6be7aa26af5e","code":"","links":[{"label":"点我下载","url":"https://pan.quark.cn/s/6be7aa26af5e","code":""}],"price":"免费","updatedAt":"2026-12-25","platforms":["web","windows"],"pinned":true}]}</script>
+  <script id="inline-app">(function () {
+  'use strict';
+
+  var $ = function (sel, root) { return (root || document).querySelector(sel); };
+  var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+  var esc = function (s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  };
+  var safeUrl = function (u) {
+    try { var p = new URL(u, location.href); return /^https?:$/.test(p.protocol) ? p.href : '#'; }
+    catch (e) { return '#'; }
+  };
+  var PAGE_SIZE = 9999;
+  var SHARE_CODE = new URLSearchParams(location.search).get('sharecode') || '';
+  function freshUrl(file) {
+    var url = './' + file + '?t=' + Date.now();
+    if (SHARE_CODE) url += '&sharecode=' + encodeURIComponent(SHARE_CODE);
+    return url;
+  }
+
+  var state = {
+    data: null,
+    version: '',
+    category: 'all',
+    platform: 'all',
+    sort: 'original',
+    query: '',
+    favOnly: false,
+    page: 1,
+    bannerIndex: 0,
+    favorites: []
+  };
+
+  try { state.favorites = JSON.parse(localStorage.getItem('toolbox-favorites') || '[]') || []; } catch (e) { state.favorites = []; }
+
+  function readBoot() {
+    var el = document.getElementById('boot-data');
+    if (!el) return null;
+    try { return JSON.parse(el.textContent); } catch (e) { return null; }
+  }
+
+  function applyData(data, silent) {
+    if (!data || !Array.isArray(data.resources)) return;
+    state.data = data;
+    state.version = data.site && data.site.version || '';
+    renderAll();
+    if (!silent) {
+      var pill = $('#hero-updated');
+      if (pill) pill.textContent = '实时同步 · ' + ((data.site && data.site.updatedAt) || '刚刚');
+    }
+  }
+
+  function fetchDataNow() {
+    return fetch(freshUrl('data.json'), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (data) { applyData(data, false); })
+      .catch(function () {});
+  }
+
+  var lastCheck = 0;
+  function fetchLatest(checkOnly) {
+    var now = Date.now();
+    if (now - lastCheck < 10000) return Promise.resolve();
+    lastCheck = now;
+    return fetch(freshUrl('version.json'), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (v) {
+        if (!v || !v.version) return;
+        if (state.version && v.version !== state.version) {
+          showUpdateToast(v.notice || '发现新资源，点击立即刷新');
+          if (!checkOnly) return fetchDataNow();
+        }
+      })
+      .catch(function () {});
+  }
+
+  var toastTimer = null;
+  function showUpdateToast(msg) {
+    var toast = $('#update-toast');
+    if (!toast) return;
+    $('#update-toast-text').textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 12000);
+  }
+
+  function renderHeader() {
+    var site = state.data.site || {};
+    $('#brand-name').textContent = site.name || '白哥工具箱';
+    $('#brand-slogan').textContent = site.slogan || '';
+    document.title = (site.name || '白哥工具箱') + ' - ' + (site.slogan || '资源库');
+    var meta = $('meta[name="description"]');
+    if (meta) meta.setAttribute('content', site.description || '');
+    $('#hero-updated').textContent = '实时同步 · ' + (site.updatedAt || '刚刚');
+    $('#footer-name').textContent = site.name || '白哥工具箱';
+  }
+
+  function renderQuickCategories() {
+    var cats = state.data.categories || [];
+    $('#quick-categories').innerHTML = cats.map(function (c) {
+      return '<button type="button" class="quick-category-chip' + (state.category === c.id ? ' active' : '') +
+        '" data-category="' + esc(c.id) + '" data-tone="' + esc(c.tone || 'all') + '" title="' + esc(c.description || '') + '">' +
+        '<span class="quick-category-icon">' + esc(c.emoji || '✨') + '</span><span>' + esc(c.label) + '</span></button>';
+    }).join('');
+    $$('#header-nav .nav-link').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.category === state.category);
+    });
+  }
+
+  function renderBanners() {
+    var slides = state.data.banners || [];
+    if (!slides.length) { $('#banner-wrap').style.display = 'none'; return; }
+    $('#banner-track').innerHTML = slides.map(function (s) {
+      return '<div class="banner-slide" data-tone="' + esc(s.tone || 'warm') + '">' +
+        '<span class="banner-eyebrow">' + esc(s.eyebrow || '') + '</span>' +
+        '<h2>' + esc(s.title || '') + '</h2>' +
+        '<p>' + esc(s.subtitle || '') + '</p>' +
+        '<button type="button" class="banner-action" data-banner-category="' + esc(s.category || 'all') + '">' + esc(s.action || '查看') + ' →</button>' +
+        '</div>';
+    }).join('');
+    $('#banner-dots').innerHTML = slides.map(function (_, i) {
+      return '<button type="button" class="banner-dot' + (i === 0 ? ' active' : '') + '" data-dot="' + i + '" aria-label="第' + (i + 1) + '张"></button>';
+    }).join('');
+    goBanner(0);
+  }
+
+  function goBanner(i) {
+    var slides = state.data.banners || [];
+    if (!slides.length) return;
+    state.bannerIndex = (i + slides.length) % slides.length;
+    $('#banner-track').style.transform = 'translateX(-' + (state.bannerIndex * 100) + '%)';
+    $$('#banner-dots .banner-dot').forEach(function (d, idx) { d.classList.toggle('active', idx === state.bannerIndex); });
+  }
+
+  function renderPlatforms() {
+    var sel = $('#platform-select');
+    if (!sel) return;
+    var list = state.data.platforms || [];
+    sel.style.display = list.length > 1 ? '' : 'none';
+    sel.innerHTML = list.map(function (p) {
+      return '<option value="' + esc(p.id) + '"' + (state.platform === p.id ? ' selected' : '') + '>' + esc(p.label) + '</option>';
+    }).join('');
+  }
+
+  function highlight(text, q) {
+    var safe = esc(text);
+    if (!q) return safe;
+    var parts = q.trim().split(/\s+/).filter(Boolean).slice(0, 5);
+    parts.forEach(function (p) {
+      var re = new RegExp('(' + p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      safe = safe.replace(re, '<mark>$1</mark>');
+    });
+    return safe;
+  }
+
+  function getFiltered() {
+    var res = (state.data && state.data.resources) || [];
+    var q = state.query.trim().toLowerCase();
+    var terms = q.split(/\s+/).filter(Boolean);
+    var cats = {};
+    (state.data.categories || []).forEach(function (c) { cats[c.id] = c.label; });
+
+    var list = res.filter(function (r) {
+      if (!q && state.category !== 'all' && r.category !== state.category) return false;
+      if (!q && state.platform !== 'all' && (!r.platforms || r.platforms.indexOf(state.platform) === -1)) return false;
+      if (state.favOnly && state.favorites.indexOf(r.id) === -1) return false;
+      if (terms.length) {
+        var hay = [r.title, r.summary, r.type, r.bestFor, r.author, r.issue, r.code, r.alias,
+          cats[r.category] || '', (r.tags || []).join(' ')].join(' ').toLowerCase();
+        for (var i = 0; i < terms.length; i++) if (hay.indexOf(terms[i]) === -1) return false;
+      }
+      return true;
+    });
+
+    list.sort(function (a, b) {
+      if (state.sort === 'original') return (a.order == null ? 9999 : a.order) - (b.order == null ? 9999 : b.order);
+      if (state.sort === 'name') return String(a.title).localeCompare(String(b.title), 'zh-CN');
+      if (state.sort === 'pinned') {
+        var pa = a.pinned ? 1 : 0, pb = b.pinned ? 1 : 0;
+        if (pa !== pb) return pb - pa;
+      }
+      return String(b.updatedAt || '').localeCompare(String(a.updatedAt || '')) || ((b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
+    });
+    return list;
+  }
+
+  function isNew(updatedAt) {
+    if (!updatedAt || !state.data || !state.data.site || !state.data.site.updatedAt) return false;
+    return String(updatedAt).slice(0, 10) === String(state.data.site.updatedAt).slice(0, 10);
+  }
+
+  var lastGridKey = '';
+  function renderFeed() {
+    var list = getFiltered();
+    var total = list.length;
+
+    var catLabel = (state.data.categories || []).filter(function (c) { return c.id === state.category; })[0];
+    $('#feed-title').textContent = state.query ? '搜索结果' : (catLabel ? catLabel.label : '资源列表');
+
+    var status = $('#search-status');
+    if (state.query) {
+      status.classList.add('show');
+      $('#search-status-text').textContent = '「' + state.query + '」找到 ' + total + ' 个相关资源';
+    } else { status.classList.remove('show'); }
+
+    if (!list.length) {
+      var placeholder = state.query
+        ? { title: '没有找到匹配的资源', desc: '换个关键词，或清除筛选条件再试试' }
+        : { title: '敬请期待', desc: '内容正在整理中，很快与大家见面' };
+      var emptyKey = 'empty:' + placeholder.title;
+      if (emptyKey !== lastGridKey) {
+        lastGridKey = emptyKey;
+        $('#resource-grid').innerHTML = '<div class="empty-state"><strong>' + placeholder.title + '</strong>' + placeholder.desc + '</div>';
+      }
+      return;
+    }
+
+    var gridKey = state.query + '|' + list.map(function (r) { return r.id; }).join(',');
+    if (gridKey === lastGridKey) return;
+    lastGridKey = gridKey;
+    $('#resource-grid').innerHTML = list.map(function (r) {
+      return '<article class="resource-card" data-id="' + esc(r.id) + '">' +
+        '<h3 class="card-title">' + highlight((r.issue ? r.issue + ' ' : '') + r.title, state.query) + '</h3>' +
+        '</article>';
+    }).join('');
+  }
+
+  function renderAll() {
+    renderHeader();
+    renderQuickCategories();
+    renderBanners();
+    renderPlatforms();
+    renderFeed();
+  }
+
+  function openDetail(id) {
+    var r = ((state.data && state.data.resources) || []).filter(function (x) { return x.id === id; })[0];
+    if (!r) return;
+    var linkList = Array.isArray(r.links) && r.links.length ? r.links : (r.link ? [{ label: '网盘链接', url: r.link, code: r.code || '' }] : []);
+    var linkHtml = linkList.map(function (l, idx) {
+      var url = safeUrl(l.url);
+      if (!url || url === '#') return '';
+      return '<div class="glass-link-card">' +
+        '<div class="glass-link-label">' + esc(linkList.length > 1 ? (l.label || ('下载链接 ' + (idx + 1))) : '网盘链接') + '</div>' +
+        '<div class="glass-link-url">' + esc(url) + '</div>' +
+        (l.code ? '<button type="button" class="glass-code" data-copy="' + esc(l.code) + '">提取码 ' + esc(l.code) + ' · 点击复制</button>' : '') +
+        '<div class="glass-actions">' +
+          '<button type="button" class="glass-btn" data-copy="' + esc(url) + '">复制链接</button>' +
+          '<a class="glass-btn primary" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">打开网盘 ↗</a>' +
+        '</div></div>';
+    }).join('');
+    $('#modal-body').innerHTML =
+      '<button type="button" class="modal-close" id="modal-close" aria-label="关闭">×</button>' +
+      '<div class="modal-hint">点击或复制下方链接打开</div>' +
+      '<h3 class="modal-head-title">' + esc((r.issue ? r.issue + ' ' : '') + r.title) + '</h3>' +
+      (linkHtml || '<div class="no-link">暂无下载链接</div>');
+    $('#modal-mask').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeDetail() {
+    $('#modal-mask').classList.remove('show');
+    document.body.style.overflow = '';
+  }
+
+  function copyText(text) {
+    var done = function () {
+      var toast = $('#copy-toast');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.id = 'copy-toast';
+        toast.className = 'copy-toast';
+        document.body.appendChild(toast);
+      }
+      toast.textContent = '已复制到剪贴板';
+      toast.classList.add('show');
+      clearTimeout(copyText._timer);
+      copyText._timer = setTimeout(function () { toast.classList.remove('show'); }, 1800);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text, done); });
+    } else { fallbackCopy(text, done); }
+  }
+
+  function fallbackCopy(text, done) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  function setQuery(q, focus) {
+    state.query = q;
+    state.page = 1;
+    var input = $('#search-input');
+    input.value = q;
+    $('#search-clear').classList.toggle('show', !!q);
+    renderFeed();
+    if (focus) input.focus();
+  }
+
+  function debounce(fn, ms) {
+    var t;
+    return function () {
+      var self = this, args = arguments;
+      clearTimeout(t);
+      t = setTimeout(function () { fn.apply(self, args); }, ms);
+    };
+  }
+
+  function bindEvents() {
+    var input = $('#search-input');
+    input.addEventListener('input', debounce(function () {
+      state.query = input.value;
+      state.page = 1;
+      $('#search-clear').classList.toggle('show', !!input.value);
+      renderFeed();
+    }, 90));
+
+    $('#search-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      setQuery(input.value, false);
+      $('#feed-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    $('#search-clear').addEventListener('click', function () { setQuery('', true); });
+    $('#clear-search').addEventListener('click', function () { setQuery('', false); });
+
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      var copyBtn = t.closest('[data-copy]');
+      if (copyBtn) {
+        copyText(copyBtn.dataset.copy || '');
+        return;
+      }
+
+      var catBtn = t.closest('[data-category]');
+      if (catBtn) {
+        state.category = catBtn.dataset.category;
+        state.favOnly = false; state.page = 1;
+        setQuery('', false);
+        renderQuickCategories();
+        window.scrollTo(0, 0);
+        return;
+      }
+
+      var bannerCat = t.closest('[data-banner-category]');
+      if (bannerCat) {
+        state.category = bannerCat.dataset.bannerCategory;
+        state.favOnly = false; state.page = 1;
+        setQuery('', false);
+        renderQuickCategories();
+        window.scrollTo(0, 0);
+        return;
+      }
+
+      var dot = t.closest('[data-dot]');
+      if (dot) { goBanner(Number(dot.dataset.dot)); return; }
+      if (t.closest('#banner-prev')) { goBanner(state.bannerIndex - 1); return; }
+      if (t.closest('#banner-next')) { goBanner(state.bannerIndex + 1); return; }
+
+      var card = t.closest('.resource-card');
+      if (card && !t.closest('a') && !t.closest('button')) { openDetail(card.dataset.id); return; }
+
+      if (t.closest('#modal-close') || t.id === 'modal-mask') { closeDetail(); return; }
+      if (t.closest('#header-search-btn')) { focusSearch(); return; }
+      if (t.closest('#update-refresh')) {
+        $('#update-toast').classList.remove('show');
+        fetchDataNow();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+      if (t.closest('#update-close')) { $('#update-toast').classList.remove('show'); return; }
+    });
+
+    $('#home-btn').addEventListener('click', function () {
+      state.category = 'all';
+      state.platform = 'all';
+      state.query = '';
+      $('#search-input').value = '';
+      $('#search-clear').classList.remove('show');
+      renderQuickCategories();
+      renderFeed();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { closeDetail(); $('#update-toast').classList.remove('show'); }
+      if ((e.key === '/' && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) {
+        e.preventDefault(); focusSearch();
+      }
+    });
+
+    var bannerTimer = setInterval(function () {
+      if (state.data && state.data.banners && state.data.banners.length > 1) goBanner(state.bannerIndex + 1);
+    }, 6000);
+    var wrap = $('#banner-wrap');
+    wrap.addEventListener('mouseenter', function () { clearInterval(bannerTimer); });
+    wrap.addEventListener('mouseleave', function () {
+      bannerTimer = setInterval(function () { goBanner(state.bannerIndex + 1); }, 6000);
+    });
+
+    setInterval(function () { fetchLatest(true); }, 60000);
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') fetchLatest(true); });
+    window.addEventListener('online', function () { fetchLatest(true); });
+  }
+
+  function focusSearch() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    setTimeout(function () { $('#search-input').focus({ preventScroll: true }); }, 180);
+  }
+
+  function init() {
+    var boot = readBoot();
+    if (boot) applyData(boot, true);
+    bindEvents();
+    fetchLatest(false);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</body>
+</html>
